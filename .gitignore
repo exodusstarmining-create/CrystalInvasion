@@ -1,0 +1,21 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# the upload key never goes into the repository
+*.jks
+*.keystore
+keystore.properties
+
+# iPhone: made at build time on GitHub
+ios/CrystalInvasion/Game/
+ios/*.xcodeproj/
+ios-results/
+upload-key*
+*.p12
+*.apk
+*.aab

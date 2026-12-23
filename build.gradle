@@ -1,0 +1,4 @@
+// Crystal Invasion for Android: the game is a web page (app/src/main/assets) shown full screen under a banner ad.
+plugins {
+    id 'com.android.application' version '8.13.2' apply false
+}

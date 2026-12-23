@@ -1,0 +1,122 @@
+# Builds the Google Play file for Crystal Invasion every time the main branch changes (or when started by hand
+# from the Actions tab), tries the app on an Android phone emulator, and puts the results on the
+# "build-output" branch: the app bundle (.aab, unsigned: it is signed with the upload key outside GitHub)
+# and its fingerprint, Android's own checks of the app (lint), screenshots from the emulator, and its log.
+name: Build for Google Play
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One build at a time: a newer change replaces a build still running (both would write the build-output branch).
+concurrency:
+  group: build-output
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04      # pinned: GitHub moves ubuntu-latest to Ubuntu 26 from October 19, 2026
+    timeout-minutes: 50
+    steps:
+      # Each helper is pinned to the exact release it was checked with (the comment names the version).
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961   # v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a   # v4
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4
+        with:
+          node-version: '22'
+
+      - name: The game and the app show the same version
+        shell: bash
+        run: |
+          APP=$(grep -oP "^\s*versionName '\K[^']+" app/build.gradle || true)
+          CODE=$(grep -oP "^\s*versionCode \K[0-9]+" app/build.gradle || true)
+          GAME=$(grep -oP "^const VERSION = '\K[^']+" app/src/main/assets/index.html || true)
+          echo "::notice title=version::app $APP (code $CODE), game shows $GAME"
+          if [ -z "$GAME" ] || [ "$GAME" != "$APP" ]; then
+            echo "::error title=version::the app says $APP but the game says '$GAME': change both together"
+            exit 1
+          fi
+          grep -q '^ci.admobAppId=ca-app-pub-3940256099942544' gradle.properties && echo "::warning title=ads::Google's test ads: put the real AdMob IDs in gradle.properties before the public release"
+          grep -q '^ci.gamesProjectId=$' gradle.properties && echo "::warning title=scores::world scores are not set up yet (gradle.properties)"
+          exit 0
+
+      - name: Build the app bundle and a test copy of the app
+        run: ./gradlew --no-daemon bundleRelease assembleDebug
+
+      - name: Keep the app bundle as built, with its fingerprint
+        shell: bash
+        run: |
+          mkdir -p /tmp/out
+          cp app/build/outputs/bundle/release/app-release.aab /tmp/out/crystal-invasion-unsigned.aab
+          cd /tmp/out && sha256sum crystal-invasion-unsigned.aab > crystal-invasion-unsigned.aab.sha256
+          echo "::notice title=bundle::$(cut -c1-64 crystal-invasion-unsigned.aab.sha256) $(stat -c %s crystal-invasion-unsigned.aab) bytes"
+
+      - name: Android's own checks of the app (lint)
+        continue-on-error: true
+        shell: bash
+        run: |
+          RC=0; ./gradlew --no-daemon lintRelease > /tmp/lint.log 2>&1 || RC=$?
+          echo "::notice title=lint run::exit $RC $(tail -3 /tmp/lint.log | tr '\n' ' ' | cut -c1-300)"
+          python3 .github/lint-summary.py app/build/reports/lint-results-release.xml
+          mkdir -p /tmp/out/lint
+          cp app/build/reports/lint-results-release.* /tmp/out/lint/ 2>/dev/null || true
+
+      - name: Let the emulator use the processor directly
+        if: ${{ !contains(github.event.head_commit.message, '[quick]') }}
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Try the app on an Android phone emulator
+        if: ${{ !contains(github.event.head_commit.message, '[quick]') }}
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d   # v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .github/emulator-test.sh
+
+      - name: Put the results on the build-output branch
+        if: always()
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          mkdir -p /tmp/out
+          echo "::notice title=bundle kept::$(ls -la /tmp/out | tr '\n' ' ' | cut -c1-400)"
+          if [ -d emulator-results ]; then
+            cp -r emulator-results /tmp/out/
+            echo "::notice title=emulator files::$(ls emulator-results | tr '\n' ' ')"
+          else
+            echo "::warning title=emulator::no emulator results"
+          fi
+          echo "${GITHUB_SHA}" > /tmp/out/built-from-commit.txt
+          cd /tmp/out
+          git init -q -b build-output
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Build of ${GITHUB_SHA}"
+          OUT=$(git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" build-output 2>&1); RC=$?
+          OUT="${OUT//$TOKEN/***}"
+          echo "::notice title=push::rc=$RC $(echo "$OUT" | tr '\n' ' ' | cut -c1-900)"
+          exit $RC

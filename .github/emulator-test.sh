@@ -1,0 +1,56 @@
+#!/bin/bash
+# Runs inside the Android emulator step: installs the test copy, plays it, tries the Back button, the banner, the
+# privacy settings, leaving and coming back, and a page that stops. Takes screenshots along the way. Nothing here
+# stops the build if something goes wrong; the notes, the pictures and the log show what happened.
+PKG=com.exodusstar.crystalinvasion; ACT=$PKG/.MainActivity
+OUT=emulator-results; mkdir -p "$OUT"
+shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
+note() { echo "::notice title=$1::$2"; echo "$1: $2" >> "$OUT/notes.txt"; }
+top() { adb shell dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity" | sed 's/^ *//' | cut -c1-140 | tr -d '\r'; }
+hook() { P=$(adb shell pidof $PKG | tr -d '\r'); adb forward --remove-all; adb forward tcp:9222 localabstract:webview_devtools_remote_$P > /dev/null; }
+page() { node .github/cdp.mjs 9222 eval "$1" 2>&1 | tail -1; }
+S="JSON.stringify({state:__ci.state, on:[...document.querySelectorAll('.ov.on')].map(e=>e.id).join(), level:__ci.level, score:__ci.score, H:innerHeight, W:innerWidth, music:!!(__ci.MUS.cur&&__ci.MUS.cur.ready), sound:__ci.AC&&__ci.AC.state, art:!!__ci.art('gems'), app:!!window.CIApp, adSpace:document.body.classList.contains('ad'), ver:document.getElementById('verTap').textContent})"
+
+adb install -r app/build/outputs/apk/debug/app-debug.apk > "$OUT/install.txt" 2>&1
+note install "$(tr '\n' ' ' < "$OUT/install.txt" | cut -c1-300)"
+adb shell settings put secure immersive_mode_confirmations confirmed
+adb logcat -c; adb logcat -G 8M
+adb shell am start -W -n $ACT > "$OUT/start.txt" 2>&1
+sleep 4; shot 1-logo; sleep 26; shot 2-menu-with-banner; hook
+note start "$(grep -E 'LaunchState|TotalTime' "$OUT/start.txt" | tr -d '\r' | tr '\n' ' ') screen $(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1)"
+note menu "$(page "$S")"
+note banner "$(adb logcat -d | grep -E 'CrystalInvasion.*(banner|consent|age range|ads)' | sed 's/.*CrystalInvasion: //' | tr '\n' '|' | cut -c1-900)"
+
+page "document.getElementById('btnStart').click()" > /dev/null; sleep 3
+note playing "$(node .github/cdp.mjs 9222 play 45 2>&1 | tail -3 | tr '\n' ' ')"; shot 3-playing
+page "__ci.state==='play'||__ci.startLevel(3)" > /dev/null; sleep 1
+adb shell input keyevent KEYCODE_BACK; sleep 2; shot 4-back-pauses; note "Back in a game" "$(page "$S")"
+adb shell input keyevent KEYCODE_BACK; sleep 2; note "Back again" "$(page "$S")"
+adb shell input keyevent KEYCODE_HOME; sleep 4; note "home: page" "$(page "$S")"
+adb shell am start -n $ACT > /dev/null 2>&1; sleep 4; shot 5-back-in-the-game; note "returned" "$(page "$S")"
+
+page "document.getElementById('btnPauseMenu').click(); document.getElementById('btnPrefs').click(); document.getElementById('btnPriv').click()" > /dev/null; sleep 2
+shot 6-privacy-settings; note privacy "$(page "JSON.stringify(__ci.priv)")"
+page "document.getElementById('p_ads').click()" > /dev/null; sleep 8; shot 7-personalized-off; note "ads off" "$(page "JSON.stringify(__ci.priv)")"
+page "document.getElementById('btnPrivBack').click(); document.getElementById('btnPrefsBack').click(); document.getElementById('btnScores').click(); document.getElementById('btnWorld').click()" > /dev/null; sleep 1; shot 8-world-scores
+adb shell input keyevent KEYCODE_BACK; sleep 1; page "document.getElementById('btnAbout').click(); document.getElementById('btnPrivacy').click()" > /dev/null; sleep 6; shot 9-privacy-policy-opens; note "policy link" "$(top)"
+adb shell am start -n $ACT > /dev/null 2>&1; sleep 3; adb shell input keyevent KEYCODE_BACK; sleep 2; adb shell input keyevent KEYCODE_BACK; sleep 3
+note "Back on the menu" "$(top) | still ready: process $(adb shell pidof $PKG | tr -d '\r')"
+adb shell am start -W -n $ACT > /dev/null 2>&1; sleep 3; hook
+
+node .github/cdp.mjs 9222 crash > /dev/null 2>&1; sleep 14; hook; note "after the page stopped" "$(page "$S")"; shot 10-after-restart
+adb shell am force-stop $PKG; adb shell am start -W -n $ACT > /dev/null 2>&1; sleep 12; hook; note "closed and opened: choices kept" "$(page "JSON.stringify([__ci.priv, Object.keys(__ci.scores).length, !!localStorage.getItem('ciSave')])")"
+
+# With no internet the game must still open and play
+adb shell svc wifi disable; adb shell svc data disable; adb shell am force-stop $PKG; sleep 2
+adb shell am start -W -n $ACT > /dev/null 2>&1; sleep 14; hook; page "document.getElementById('btnStart').click();document.getElementById('btnStart').click()" > /dev/null
+note offline "$(node .github/cdp.mjs 9222 play 12 2>&1 | tail -1)"; shot 11-offline
+
+adb logcat -d > "$OUT/logcat-full.txt" 2>&1
+grep -E "CrystalInvasion|AndroidRuntime|FATAL|chromium" "$OUT/logcat-full.txt" > "$OUT/logcat-game.txt" 2>&1
+note "game log" "$(grep -E 'CrystalInvasion|FATAL|AndroidRuntime' "$OUT/logcat-game.txt" | tail -14 | sed 's/.*CrystalInvasion: //' | tr '\n' '|' | cut -c1-1500)"
+D=$(grep -E "Killing [0-9]+:$PKG|app died|FATAL EXCEPTION|ANR in|Force removing ActivityRecord.*$PKG" "$OUT/logcat-full.txt" | grep -v 'force stop\|from pid' | tail -5 | tr '\n' '|' | cut -c1-1200)
+note "app deaths" "${D:-none}"
+note memory "$(adb shell dumpsys meminfo $PKG | grep -m1 'TOTAL PSS' | tr -s ' ')"
+gzip -f "$OUT/logcat-full.txt"
+exit 0

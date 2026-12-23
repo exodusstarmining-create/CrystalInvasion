@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space">#070A14</color>       <!-- the game's night sky -->
+    <color name="splash">#1A1036</color>      <!-- the icon's purple sky -->
+</resources>

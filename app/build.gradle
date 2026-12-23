@@ -1,0 +1,63 @@
+plugins {
+    id 'com.android.application'
+}
+
+// The IDs for ads and world scores live in gradle.properties, in one place.
+def ci = { String name -> (project.findProperty('ci.' + name) ?: '').toString().trim() }
+def quoted = { String s -> '"' + s + '"' }
+def testBanner = 'ca-app-pub-3940256099942544/9214589741'      // Google's test banner
+
+android {
+    namespace 'com.exodusstar.crystalinvasion'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.exodusstar.crystalinvasion'
+        minSdk 24
+        targetSdk 36
+        // Raise both for every update sent to Google Play. versionName must match the game's own version
+        // (const VERSION in index.html); the build on GitHub stops with an error when they differ.
+        versionCode 1
+        versionName '0.23'
+
+        resValue 'string', 'admob_app_id', ci('admobAppId')
+        resValue 'string', 'games_project_id', ci('gamesProjectId') ?: '0'
+        buildConfigField 'String', 'BANNER_ID', quoted(ci('admobBannerId'))
+        buildConfigField 'String', 'TEST_BANNER_ID', quoted(testBanner)
+        buildConfigField 'boolean', 'SCORES_READY', ci('gamesProjectId') ? 'true' : 'false'
+        for (m in ['Easy', 'Medium', 'Hard', 'Insane']) buildConfigField 'String', 'BOARD_' + m.toUpperCase(), quoted(ci('board' + m))
+    }
+
+    buildFeatures {
+        buildConfig true
+        resValues true
+    }
+
+    buildTypes {
+        debug {
+            buildConfigField 'String', 'BANNER_ID', quoted(testBanner)
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+        xmlReport true
+        htmlReport true
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0'      // the banner
+    implementation 'com.google.android.ump:user-messaging-platform:4.0.0'                  // Google's consent message
+    implementation 'com.google.android.gms:play-services-games-v2:22.1.0'                  // World scores
+    implementation 'com.google.android.play:age-signals:0.0.6'                             // the store's age range
+}
