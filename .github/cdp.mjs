@@ -1,7 +1,6 @@
 // Talks to the game inside the app's web view through Chrome's DevTools protocol. Only test copies of the app
 // (debug builds) allow this. Needs Node 22 (built-in fetch and WebSocket).
 //   node cdp.mjs <port> eval '<js>'     run a line of JavaScript in the page and print the result
-//   node cdp.mjs <port> play <seconds>  play: slide the cannon with a finger and swipe up to fire
 //   node cdp.mjs <port> crash           stop the page's process, as if the phone had run short of memory
 const [, , port, cmd, arg] = process.argv;
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -35,21 +34,6 @@ if (cmd === 'eval') {
 } else if (cmd === 'crash') {
   send('Page.crash', {}, 3000).catch(() => {});
   await wait(3500); console.log('sent');
-} else if (cmd === 'play') {
-  const [W, H] = JSON.parse(await ev('JSON.stringify([innerWidth,innerHeight])', 15000)), y = H * 0.86, t0 = Date.now();
-  const touch = (type, x, yy) => send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y: yy, id: 1 }] }, 15000);
-  let shots = 0, x = W / 2;
-  while (Date.now() - t0 < +arg * 1000) {
-    try {
-      const to = W * (0.15 + 0.7 * Math.random());
-      await touch('touchStart', x, y);
-      for (let i = 1; i <= 6; i++) { await touch('touchMove', x + (to - x) * i / 6, y); await wait(25); }
-      for (let i = 1; i <= 4; i++) { await touch('touchMove', to, y - i * 28); await wait(16); }
-      await touch('touchEnd'); x = to; shots++; await wait(500);
-      if (shots % 8 === 0) await ev(`(()=>{ if (__ci.state !== 'play') { const b = ['btnNext','btnCont'].map(i => document.getElementById(i)).find(e => e.offsetParent); if (b) b.click(); } })()`);
-    } catch (e) { console.log('NOT ANSWERING', e.message); await wait(2000); }
-  }
-  console.log(shots + ' swipes; ' + await ev(`JSON.stringify({state:__ci.state, level:__ci.level, score:__ci.score, lives:__ci.lives, shots:__ci.shotsFired, fps:Math.round(__ci.fps)})`));
 }
 try { c.ws.close(); } catch (e) {}
 process.exit(0);

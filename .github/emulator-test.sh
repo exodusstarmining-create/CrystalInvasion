@@ -22,7 +22,12 @@ note menu "$(page "$S")"
 note banner "$(adb logcat -d | grep -E 'CrystalInvasion.*(banner|consent|age range|ads)' | sed 's/.*CrystalInvasion: //' | tr '\n' '|' | cut -c1-900)"
 
 page "document.getElementById('btnStart').click()" > /dev/null; sleep 3
-note playing "$(node .github/cdp.mjs 9222 play 45 2>&1 | tail -3 | tr '\n' ' ')"; shot 3-playing
+# Real Android touches: slide the cannon with a finger, then a quick swipe up to fire
+SZ=$(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1); W=${SZ%x*}; H=${SZ#*x}
+G="JSON.stringify({state:__ci.state, level:__ci.level, score:__ci.score, lives:__ci.lives, shots:__ci.shotsFired, fps:Math.round(__ci.fps)})"
+play() { X=$((W/2)); for i in $(seq 1 $1); do N=$((W*(15+RANDOM%70)/100)); adb shell "input swipe $X $((H*88/100)) $N $((H*88/100)) 200; input swipe $N $((H*88/100)) $N $((H*66/100)) 130"; X=$N; sleep 0.6
+  [ $((i%6)) = 0 ] && page "(()=>{ if (__ci.state !== 'play') { const b = ['btnNext','btnCont'].map(i => document.getElementById(i)).find(e => e.offsetParent); if (b) b.click(); } })()" > /dev/null; [ $i = 9 ] && shot 3-playing; done; }
+play 24; note playing "$(page "$G")"; shot 3b-later
 page "__ci.state==='play'||__ci.startLevel(3)" > /dev/null; sleep 1
 adb shell input keyevent KEYCODE_BACK; sleep 2; shot 4-back-pauses; note "Back in a game" "$(page "$S")"
 adb shell input keyevent KEYCODE_BACK; sleep 2; note "Back again" "$(page "$S")"
@@ -44,7 +49,7 @@ adb shell am force-stop $PKG; adb shell am start -W -n $ACT > /dev/null 2>&1; sl
 # With no internet the game must still open and play
 adb shell svc wifi disable; adb shell svc data disable; adb shell am force-stop $PKG; sleep 2
 adb shell am start -W -n $ACT > /dev/null 2>&1; sleep 14; hook; page "document.getElementById('btnStart').click();document.getElementById('btnStart').click()" > /dev/null
-note offline "$(node .github/cdp.mjs 9222 play 12 2>&1 | tail -1)"; shot 11-offline
+sleep 2; play 5; note offline "$(page "$G")"; shot 11-offline
 
 adb logcat -d > "$OUT/logcat-full.txt" 2>&1
 grep -E "CrystalInvasion|AndroidRuntime|FATAL|chromium" "$OUT/logcat-full.txt" > "$OUT/logcat-game.txt" 2>&1

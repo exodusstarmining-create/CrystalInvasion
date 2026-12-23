@@ -3665,6 +3665,7 @@ buildRings(); buildBlocks();
 mother = newMother(); cannon = newCannon();
 state = 'intro'; introT = 0;                     // the logo intro, then the menu
 loadArt();
+if (IN_APP) audioInit();                         // 0.23: the app lets the music start with the logo; a web page has to wait for a tap
 requestAnimationFrame(frame);
 
 // For automated tests only: a read-only look at the game, and the same actions a thumb makes.

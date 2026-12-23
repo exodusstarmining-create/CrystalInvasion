@@ -51,7 +51,7 @@ final class BannerAds {
 
     private StoreAge.Group age = StoreAge.Group.UNKNOWN;
     private AdView view;
-    private boolean starting = false, ready = false, closed = false, front = false, wantsLoad = false, retrying = false;
+    private boolean starting = false, ready = false, closed = false, front = false, wantsLoad = false, retrying = false, askAgain = false;
     private long wait = RETRY_FIRST_MS;
 
     BannerAds(Activity activity, FrameLayout strip, Runnable changed) {
@@ -69,6 +69,7 @@ final class BannerAds {
     private boolean under18() { return age == StoreAge.Group.CHILD || age == StoreAge.Group.TEEN; }
 
     private void askConsent() {
+        askAgain = false;
         ConsentRequestParameters p = new ConsentRequestParameters.Builder().setTagForUnderAgeOfConsent(under18()).build();
         consent.requestConsentInfoUpdate(activity, p,
                 () -> UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity, e -> {
@@ -76,7 +77,7 @@ final class BannerAds {
                     changed.run();
                     begin();
                 }),
-                e -> { Log.w(TAG, "consent check: " + e.getMessage()); changed.run(); begin(); });
+                e -> { Log.w(TAG, "consent check: " + e.getMessage()); changed.run(); begin(); askAgain = !starting; });
     }
 
     /** Starts Google's ads once, and only when they are allowed. Google's own test banner needs nobody's consent. */
@@ -173,6 +174,7 @@ final class BannerAds {
 
     void resume() {
         front = true;
+        if (askAgain) askConsent();                   // there was no internet the first time
         if (wantsLoad) load();
     }
 
