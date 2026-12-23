@@ -240,16 +240,53 @@ public class MainActivity extends Activity {
     }
 
     /**
-     * While a level is being played, the lower half of the screen is for the thumb. Android's own sideways gestures
-     * there (Back from the sides, and jumping to the last app along the bottom) are switched off. Swiping up for the
-     * home screen always works, and on menus and in a pause everything is as usual.
+     * While a level is being played, the lower half of the screen is for the thumb:
+     *   - a swipe up from the bottom edge brings back the phone's hidden buttons (or bar), right under the thumb, where
+     *     the next touch would switch apps. They are hidden again at once (see barsWatch);
+     *   - with gesture navigation, Android's sideways gestures there (Back, and jumping to the last app) are switched off.
+     * On menus and in a pause everything is as usual, so the gear button is always the way out.
      */
     private void guardGestures(boolean playing) {
         guarding = playing;
+        hideSystemBars();
+        idle.removeCallbacks(barsWatch);
+        if (playing) idle.postDelayed(barsWatch, BARS_LOOK_MS);
         if (Build.VERSION.SDK_INT < 29) return;
         int w = stage.getWidth(), h = stage.getHeight();
         stage.setSystemGestureExclusionRects(playing && h > 0
                 ? Collections.singletonList(new Rect(0, h / 2, w, h)) : Collections.<Rect>emptyList());
+    }
+
+    // The phone's bars came back while a level is being played: away again, before a thumb can land on them. Checked over
+    // and over while playing, because one request to hide can get lost while the bars are still sliding in.
+    private static final long BARS_LOOK_MS = 70;
+    private int barsTries = 0, barsCount = 0;
+    private long barsSince = 0;
+    private final Runnable barsWatch = new Runnable() {
+        @Override
+        public void run() {
+            if (!guarding || !resumed || Build.VERSION.SDK_INT < 30) return;
+            WindowInsets now = root.getRootWindowInsets();
+            boolean up = now != null && (now.isVisible(WindowInsets.Type.navigationBars()) || now.isVisible(WindowInsets.Type.statusBars()));
+            if (!up) {
+                if (barsTries > 0) Log.i(TAG, "bars hidden again after " + barsTries);
+                barsTries = 0;
+            } else {
+                if (barsTries++ == 0) barsCame();
+                WindowInsetsController c = getWindow().getInsetsController();
+                if (c != null) {
+                    if (barsTries % 4 == 0) c.show(WindowInsets.Type.systemBars());      // the phone thinks they are hidden already: say it anew
+                    c.hide(WindowInsets.Type.systemBars());
+                }
+            }
+            idle.postDelayed(this, BARS_LOOK_MS);
+        }
+    };
+
+    private void barsCame() {
+        long t = SystemClock.elapsedRealtime();                        // again and again: perhaps someone wants to leave
+        if (t - barsSince > 8000) { barsSince = t; barsCount = 0; }
+        if (++barsCount == 4) toast("To leave the game, tap the gear first");
     }
 
     private void run(String js) {
@@ -405,8 +442,10 @@ public class MainActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 30) {
             WindowInsetsController c = w.getInsetsController();
             if (c != null) {
+                // Playing: a swipe shows the bars the plain way, which the app can see and undo (barsWatch). Otherwise
+                // they float over the game for a few seconds, as usual in full-screen apps, and the app is not told.
+                c.setSystemBarsBehavior(guarding ? WindowInsetsController.BEHAVIOR_DEFAULT : WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
                 c.hide(WindowInsets.Type.systemBars());
-                c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
             }
         } else {
             w.getDecorView().setSystemUiVisibility(
@@ -427,6 +466,7 @@ public class MainActivity extends Activity {
         resumed = false;
         ads.pause();
         idle.removeCallbacks(sleepCheck);
+        idle.removeCallbacks(barsWatch);
         awake = false;
         getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         if (web != null) {

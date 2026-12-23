@@ -34,11 +34,19 @@ adb shell input keyevent KEYCODE_BACK; sleep 2; note "Back again" "$(page "$S")"
 adb shell input keyevent KEYCODE_HOME; sleep 4; note "home: page" "$(page "$S")"
 adb shell am start -n $ACT > /dev/null 2>&1; sleep 4; shot 5-back-in-the-game; note "returned" "$(page "$S")"
 
-# Android's own gesture along the bottom edge (jump to the last app) must not take the player out of a game
-adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural; sleep 5
-page "__ci.resumeGame()" > /dev/null; sleep 1; B=0
-for i in 1 2 3; do adb shell input swipe $((W/2)) $((H-3)) $((W/2)) $((H-500)) 130; sleep 1.1; adb shell input swipe $((W*15/100)) $((H-8)) $((W*85/100)) $((H-8)) 220; sleep 6; top | grep -q $PKG && B=$((B+1)); done
-note "bottom-edge drags" "stayed in the game $B of 3; $(page "$S" | cut -c1-60)"; page "__ci.state==='play'&&__ci.pauseGame()" > /dev/null; sleep 1
+# A swipe up from the bottom edge brings back the phone's hidden buttons. The next touch there must not leave the game.
+B=0; T=0
+for nav in threebutton gestural; do
+  adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.$nav; sleep 6
+  for i in 1 2 3; do
+    adb shell am start -n $ACT > /dev/null 2>&1; sleep 2; page "__ci.state==='paused'&&__ci.resumeGame()" > /dev/null; sleep 1
+    adb shell input swipe $((W/2)) $((H-3)) $((W/2)) $((H-500)) 130; sleep 1
+    if [ $nav = threebutton ]; then adb shell input tap $((W*77/100)) $((H-55)); else adb shell input swipe $((W*15/100)) $((H-8)) $((W*85/100)) $((H-8)) 220; fi
+    sleep 4; T=$((T+1)); top | grep -q $PKG && B=$((B+1))
+  done
+done
+note "bottom-edge touches" "stayed in the game $B of $T; $(page "$S" | cut -c1-60)"
+adb shell am start -n $ACT > /dev/null 2>&1; sleep 2; page "__ci.state==='play'&&__ci.pauseGame()" > /dev/null; sleep 1
 page "document.getElementById('btnPauseMenu').click(); document.getElementById('btnPrefs').click(); document.getElementById('btnPriv').click()" > /dev/null; sleep 2
 shot 6-privacy-settings; note privacy "$(page "JSON.stringify(__ci.priv)")"
 page "document.getElementById('p_ads').click()" > /dev/null; sleep 8; shot 7-personalized-off; note "ads off" "$(page "JSON.stringify(__ci.priv)")"
