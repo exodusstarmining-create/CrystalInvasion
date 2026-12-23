@@ -1,4 +1,4 @@
-package com.exodusstar.crystalinvasion;
+package com.stephenseachord.crystalinvasion;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;

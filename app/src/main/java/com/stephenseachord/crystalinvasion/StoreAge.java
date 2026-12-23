@@ -1,6 +1,6 @@
-package com.exodusstar.crystalinvasion;
+package com.stephenseachord.crystalinvasion;
 
-import static com.exodusstar.crystalinvasion.CrystalApp.TAG;
+import static com.stephenseachord.crystalinvasion.CrystalApp.TAG;
 
 import android.app.Activity;
 import android.os.Handler;

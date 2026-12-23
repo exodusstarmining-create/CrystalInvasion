@@ -2,7 +2,7 @@
 # Runs inside the Android emulator step: installs the test copy, plays it, tries the Back button, the banner, the
 # privacy settings, leaving and coming back, and a page that stops. Takes screenshots along the way. Nothing here
 # stops the build if something goes wrong; the notes, the pictures and the log show what happened.
-PKG=com.exodusstar.crystalinvasion; ACT=$PKG/.MainActivity
+PKG=com.stephenseachord.crystalinvasion; ACT=$PKG/.MainActivity
 OUT=emulator-results; mkdir -p "$OUT"
 shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
 note() { echo "::notice title=$1::$2"; echo "$1: $2" >> "$OUT/notes.txt"; }

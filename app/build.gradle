@@ -8,11 +8,11 @@ def quoted = { String s -> '"' + s + '"' }
 def testBanner = 'ca-app-pub-3940256099942544/9214589741'      // Google's test banner
 
 android {
-    namespace 'com.exodusstar.crystalinvasion'
+    namespace 'com.stephenseachord.crystalinvasion'
     compileSdk 36
 
     defaultConfig {
-        applicationId 'com.exodusstar.crystalinvasion'
+        applicationId 'com.stephenseachord.crystalinvasion'
         minSdk 24
         targetSdk 36
         // Raise both for every update sent to Google Play. versionName must match the game's own version

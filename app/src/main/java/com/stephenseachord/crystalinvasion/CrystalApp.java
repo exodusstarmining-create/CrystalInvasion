@@ -1,4 +1,4 @@
-package com.exodusstar.crystalinvasion;
+package com.stephenseachord.crystalinvasion;
 
 import android.app.Application;
 import android.util.Log;
