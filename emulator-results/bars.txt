@@ -1,0 +1,13 @@
+12-23 02:40:47.130  6680  6680 I CrystalInvasion: bars hidden again after 2
+12-23 02:41:37.885  7126  7126 I CrystalInvasion: bars hidden again after 1
+12-23 02:42:29.364  7569  7569 I CrystalInvasion: bars hidden again after 2
+12-23 02:43:20.515  8031  8031 I CrystalInvasion: bars hidden again after 1
+12-23 02:43:20.881  8031  8031 I CrystalInvasion: bars hidden again after 1
+12-23 02:44:11.235  8470  8470 I CrystalInvasion: bars hidden again after 2
+12-23 02:45:01.616  8928  8928 I CrystalInvasion: bars hidden again after 2
+12-23 02:45:51.681  9354  9354 I CrystalInvasion: bars hidden again after 1
+12-23 02:46:44.006  9792  9792 I CrystalInvasion: bars hidden again after 3
+12-23 02:47:23.097 10131 10131 I CrystalInvasion: bars hidden again after 4
+12-23 02:47:47.149 10357 10357 I CrystalInvasion: bars hidden again after 1
+12-23 02:47:48.357 10357 10357 I CrystalInvasion: bars hidden again after 2
+12-23 02:48:13.571 10570 10570 I CrystalInvasion: bars hidden again after 2

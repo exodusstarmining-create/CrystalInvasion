@@ -1,0 +1,24 @@
+nav: 0 (0 is three buttons)
+tap-off (guard off): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t10} | play
+tap-on (guard on): before Node.js v22.23.5 | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | Node.js v22.23.5
+tap-off-1 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+tap-on-1 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t13} | play
+tap-off-2 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+tap-on-2 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t15} | play
+tap-off-3 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+tap-on-3 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t17} | play
+tap-off-4 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+tap-on-4 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t19} | play
+quick-off-1 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+quick-on-1 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t21} | play
+quick-off-2 (guard off): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | play
+quick-on-2 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t23} | play
+double-off (guard off): before play | after: com.android.settings/.homepage.SettingsHomepageActivity t9} | paused
+double-on (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t25} | play
+drag-off (guard off): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t26} | play
+drag-on (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t27} | play
+leaving from a pause with the circle: com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+nav: 2
+home-on-1 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t28} | play
+home-on-2 (guard on): before play | after: com.google.android.apps.nexuslauncher/.NexusLauncherActivity | paused
+home-on-3 (guard on): before play | after: com.stephenseachord.crystalinvasion/.MainActivity t30} | play
