@@ -19,14 +19,16 @@ trial() { # name, guard on/off, wait, second move
   [ -n "$5" ] && adb exec-out screencap -p > $OUT/$1-after.png
 }
 adb shell am start -W -n $ACT > /dev/null; sleep 20
+adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton; sleep 6
 note nav "$(adb shell settings get secure navigation_mode) (0 is three buttons)"
 SQ=$((W*77/100)); Y=$((H-55))
 trial tap-off off 1.0 "input tap $SQ $Y" pic; trial tap-on on 1.0 "input tap $SQ $Y" pic
-for r in 1 2 3; do trial tap-off-$r off 1.0 "input tap $SQ $Y"; trial tap-on-$r on 1.0 "input tap $SQ $Y"; done
-for r in 1 2 3; do trial quick-off-$r off 0.25 "input tap $SQ $Y"; trial quick-on-$r on 0.25 "input tap $SQ $Y"; done
+for r in 1 2 3 4; do trial tap-off-$r off 1.0 "input tap $SQ $Y"; trial tap-on-$r on 1.0 "input tap $SQ $Y"; done
+for r in 1 2; do trial quick-off-$r off 0.3 "input tap $SQ $Y"; trial quick-on-$r on 0.3 "input tap $SQ $Y"; done
 trial double-off off 1.0 "input tap $SQ $Y; input tap $SQ $Y"; trial double-on on 1.0 "input tap $SQ $Y; input tap $SQ $Y"
 trial drag-off off 1.0 "input swipe $SQ $Y $((W/5)) $Y 250"; trial drag-on on 1.0 "input swipe $SQ $Y $((W/5)) $Y 250"
+page "__ci.pauseGame()"; sleep 1; adb shell input swipe $((W/2)) $((H-3)) $((W/2)) $((H-500)) 130; sleep 1; adb shell input tap $((W/2)) $Y; sleep 3; note "leaving from a pause with the circle" "$(top)"
 adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural; sleep 5; note nav "$(adb shell settings get secure navigation_mode)"
-for r in 1 2 3; do trial home-off-$r off 0.8 "input swipe $((W/2)) $((H-3)) $((W/2)) $((H/3)) 200"; trial home-on-$r on 0.8 "input swipe $((W/2)) $((H-3)) $((W/2)) $((H/3)) 200"; done
-page "__ci.pauseGame()"; sleep 1; adb shell input swipe $((W/2)) $((H-3)) $((W/2)) $((H-500)) 130; sleep 0.8; adb shell input swipe $((W/2)) $((H-3)) $((W/2)) $((H/3)) 200; sleep 3; note "leaving from a pause" "$(top)"
+for r in 1 2 3; do trial home-on-$r on 0.8 "input swipe $((W/2)) $((H-3)) $((W/2)) $((H/3)) 200"; done
+adb logcat -d | grep "CrystalInvasion" | grep -i bars > $OUT/bars.txt
 exit 0
