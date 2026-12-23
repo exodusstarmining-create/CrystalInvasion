@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05060c">
 <title>Crystal Invasion</title>
 <meta name="claude:search" content="Crystal Invasion, a phone arcade game with endless levels: slide a cannon and swipe up to fire crystals into turning rings of colored gems, break big groups, and shatter the Mother Crystal above them. Match-color shooter with combos, power-ups, boss levels, trophies and music on a dark space background.">
-<!-- Crystal Invasion, version 0.24. A game by Stephen Seachord.
+<!-- Crystal Invasion, version 0.25. A game by Stephen Seachord.
      The game is this page; the pictures are in the art folder and the music in the music folder. -->
 <style>
 :root{color-scheme:dark}
@@ -97,11 +97,35 @@ a.btn{box-sizing:border-box;font-size:21px;font-weight:600;color:#fff;background
 .link{display:block;width:100%;min-width:0;margin:9px 0}
 #btnCont{min-width:230px}#btnCont .cost{display:block;font-size:16px;font-weight:500;opacity:.85;margin-top:2px}
 .world{background:linear-gradient(#3f7dff,#2a5bd8)}
+/* 0.24: every button is a slab of cut crystal (art/btn_*.webp, rendered in Blender). The picture's cut ends keep their shape
+   and its middle stretches, so any size works. Until the pictures have loaded, the buttons are the plain ones above. */
+.gems button,.gems a.btn{position:relative;isolation:isolate;background:none;border-color:transparent;box-shadow:none;border-radius:0;text-shadow:0 1px 1px rgba(0,0,0,.55),0 0 8px rgba(0,0,0,.35);
+  --g:url(art/btn_blue.webp);--e:17px;-webkit-tap-highlight-color:transparent;transition:transform .07s}
+.gems button::before,.gems a.btn::before{content:"";position:absolute;inset:0;z-index:-1;border:var(--e) solid transparent;border-image:var(--g) 37 fill / var(--e) stretch;filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
+.gems button.opt::before{inset:-2px}.gems button.dnh::before{inset:-3px}
+.gems button.big{--e:21px}.gems button.big::before{filter:drop-shadow(0 3px 2px rgba(0,0,0,.45)) drop-shadow(0 2px 12px rgba(60,120,255,.5))}
+.gems button.alt,.gems a.btn,.gems button.opt,.gems .playRow.two #btnStart{--g:url(art/btn_dark.webp)}
+.gems button.opt.sel{background:none;border-color:transparent;--g:url(art/btn_blue.webp)}.gems button.opt.sel::after{color:#fff}
+.gems button:not(.wide):not(.big):not(.opt):not(.dnh){--g:url(art/btn_blue_s.webp)}
+.gems button.alt:not(.wide):not(.big){--g:url(art/btn_dark_s.webp)!important}
+.gems .playRow.two .big{--g:url(art/btn_blue_s.webp)}.gems .playRow.two #btnStart{background:none;--g:url(art/btn_dark_s.webp)}.gems .playRow.two #btnStart::before{filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
+.gems .playRow.two #btnStart.warn{background:none;--g:url(art/btn_red_s.webp)}
+.gems button.dnh{--g:url(art/btn_red.webp);--e:21px}.gems button.dnh::before{filter:drop-shadow(0 4px 2px rgba(0,0,0,.5)) drop-shadow(0 2px 12px rgba(255,50,70,.45))}
+.gems button.dnh.gone{background:none;--g:url(art/btn_grey.webp)}.gems button.dnh.gone::before{filter:drop-shadow(0 4px 2px rgba(0,0,0,.5))}
+.gems button.dnh:active{box-shadow:none}
+.gems button:active,.gems a.btn:active{transform:translateY(2px) scale(.985)}
+.gems button:active::before,.gems a.btn:active::before{filter:brightness(1.35)}
+/* now and then the light runs across the big ones */
+.gems button.big::after{content:"";position:absolute;inset:3px;pointer-events:none;clip-path:polygon(15px 0,calc(100% - 15px) 0,100% 15px,100% calc(100% - 15px),calc(100% - 15px) 100%,15px 100%,0 calc(100% - 15px),0 15px);
+  background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.12) 46%,rgba(255,255,255,.5) 50%,rgba(255,255,255,.12) 54%,transparent 58%) 130% 0/300% 100% no-repeat;animation:glint 6s ease-in-out infinite}
+@keyframes glint{0%,72%{background-position:130% 0}100%{background-position:-30% 0}}
+@media (max-width:384px){.gems .pair:not(.trio) button{font-size:19px}.gems .trio button{font-size:18px}.gems .playRow.two button.big{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.gems button.big::after{animation:none}}
 #adTop{display:none;position:fixed;left:0;right:0;top:env(safe-area-inset-top);height:50px;background:#0a0e1c;border-bottom:1px solid #182040;color:#3a4468;font-size:11px;letter-spacing:2px;align-items:center;justify-content:center;z-index:5}
 body.ad #adTop{display:flex}
 body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 #toast{position:absolute;left:50%;bottom:14%;transform:translateX(-50%);max-width:88%;box-sizing:border-box;text-align:center;background:#1d2442;border:1px solid #3a4677;color:#fff;font-size:18px;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:4}
-#toast.on{opacity:1}
+#toast.on{opacity:1}#toast.mid{bottom:46%}
 @media (max-height:640px){.card{padding:13px 15px}.card h2{margin:0 0 8px}button{padding:12px 16px;margin:5px 4px}button.big{padding:13px;font-size:28px}.pair button{margin:5px 0}
   button.opt{padding:13px 14px;margin:8px 0}.foot{bottom:-13px;margin:4px -15px -13px;padding:8px 15px 12px}.row{margin:9px 0}
   table.scores td,table.scores th{padding:7px 5px}button.dnh{height:62px;margin:12px auto 6px}.card p.dnhLabel{margin:0 0 4px}#scoreNote{margin:6px 0}}
@@ -188,7 +212,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 <div id="ovAbout" class="ov"><div class="card">
   <h1>Crystal Invasion</h1>
   <p>A game by Stephen Seachord</p>
-  <p class="sub" id="verTap">Version 0.24</p>
+  <p class="sub" id="verTap">Version 0.25</p>
   <a id="btnPrivacy" class="btn alt link" target="_blank" rel="noopener">Privacy policy</a>
   <a id="btnWeb" class="btn alt link" target="_blank" rel="noopener">Website</a>
   <p class="sub">Thanks for playing!</p>
@@ -233,7 +257,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 'use strict';
 
 // ===== Constants =====================================================================================
-const VERSION = '0.24';
+const VERSION = '0.25';
 const W = 540;                       // the game is laid out on a 540-wide page; the height follows the phone
 let H = 1170;
 const SLOTS = 48, S = 45, L = SLOTS * S;   // each ring is a loop of 48 crystals, 12 of them on screen (a quarter)
@@ -479,7 +503,12 @@ function loadArt() {
     im.onload = () => { ART[k] = im; if (k === 'gems') buildSprites(); if (k === 'title') logoLayer = null; };
     im.src = 'art/' + k + '.webp';
   }
+  let left = BTN_FILES.length;
+  for (const k of BTN_FILES) { const im = new Image(); im.onload = () => { BTN_ART.push(im); if (!--left) gemButtons(); }; im.src = 'art/btn_' + k + '.webp'; }
 }
+// 0.24: the crystal buttons, once all their pictures are here (the pictures are kept so they never load twice)
+const BTN_FILES = ['blue', 'blue_s', 'dark', 'dark_s', 'red', 'red_s', 'grey'], BTN_ART = [];
+function gemButtons() { document.body.classList.toggle('gems', BTN_ART.length === BTN_FILES.length && SET.art !== 'classic'); }
 let SPR = [], BRICK = null;
 function buildBrick(px) {                            // a shield block: a little cut-copper brick
   const c = document.createElement('canvas'), n = Math.ceil(12 * px); c.width = c.height = n;
@@ -2822,7 +2851,7 @@ function hide(id) { $(id).classList.remove('on'); }
 const OVERLAYS = ['ovMenu', 'ovMode', 'ovHelp', 'ovPrefs', 'ovScores', 'ovTrophies', 'ovAbout', 'ovPause', 'ovClear', 'ovOver', 'ovSet', 'ovPriv'];
 function hideAll() { OVERLAYS.forEach(hide); demoOn = false; dnhSet(0); }
 let toastT = 0;
-function toast(msg) { const el = $('toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 1800); }
+function toast(msg, mid) { const el = $('toast'); el.textContent = msg; el.classList.toggle('mid', !!mid); el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 1800); }
 function skipIntro() { introT = INTRO_LEN; showMenu(); }
 function fillMenu() {
   const sv = loadSave(), row = $('playRow');
@@ -3007,7 +3036,7 @@ function openSettings() {
 function closeSettings(restart) {
   const jump = $('f_jump') ? +$('f_jump').value : level;
   const reshuffle = readSettings();
-  hide('ovSet'); setAdSpace(); logoLayer = null;
+  hide('ovSet'); setAdSpace(); gemButtons(); logoLayer = null;
   last = performance.now();
   if (state === 'title' && !restart) { openPrefs('menu'); return; }
   if (restart) { if (state === 'title') { audioInit(); score = 0; shownScore = 0; continues = 0; } startLevel(jump || level); return; }
@@ -3136,7 +3165,7 @@ function tellPlaying() {
   const p = state === 'play'; if (p === toldPlaying) return;
   toldPlaying = p; try { window.CIApp.setPlaying(p); } catch (e) {}
 }
-function edgeTouch(e) { if (IN_APP && innerHeight - e.clientY < EDGE_PX && ++edgeTouches === 3) toast('Slide a little higher: the bottom edge belongs to the phone'); }
+function edgeTouch(e) { if (IN_APP && innerHeight - e.clientY < EDGE_PX && ++edgeTouches === 3) toast('Slide a little higher: the bottom edge belongs to the phone', true); }
 window.ciPause = () => { if (state === 'play') pauseGame(); if (AC) { try { AC.suspend(); } catch (e) {} } };
 window.ciResume = () => { if (AC) { try { AC.resume(); } catch (e) {} } };
 // The phone's Back button or gesture. true: the game did something with it; false: on the main menu, so the app steps aside.

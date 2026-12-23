@@ -124,6 +124,7 @@ public class MainActivity extends Activity {
         setContentView(root);
         // The game stays clear of the camera cut-out; the strip there is the dark sky colour.
         root.setOnApplyWindowInsetsListener((v, insets) -> {
+            if (Build.VERSION.SDK_INT >= 30) onBars(insets.isVisible(WindowInsets.Type.navigationBars()) || insets.isVisible(WindowInsets.Type.statusBars()));
             int l = 0, t = 0, r = 0, b = 0;
             if (Build.VERSION.SDK_INT >= 30) {
                 Insets c = insets.getInsets(WindowInsets.Type.displayCutout());
@@ -240,16 +241,37 @@ public class MainActivity extends Activity {
     }
 
     /**
-     * While a level is being played, the lower half of the screen is for the thumb. Android's own sideways gestures
-     * there (Back from the sides, and jumping to the last app along the bottom) are switched off. Swiping up for the
-     * home screen always works, and on menus and in a pause everything is as usual.
+     * While a level is being played, the lower half of the screen is for the thumb:
+     *   - a swipe up from the bottom edge brings back the phone's hidden buttons (or bar), right under the thumb, where
+     *     the next touch would switch apps. They are hidden again at once (see onBars);
+     *   - with gesture navigation, Android's sideways gestures there (Back, and jumping to the last app) are switched off.
+     * On menus and in a pause everything is as usual, so the gear button is always the way out.
      */
     private void guardGestures(boolean playing) {
         guarding = playing;
+        hideSystemBars();
         if (Build.VERSION.SDK_INT < 29) return;
         int w = stage.getWidth(), h = stage.getHeight();
         stage.setSystemGestureExclusionRects(playing && h > 0
                 ? Collections.singletonList(new Rect(0, h / 2, w, h)) : Collections.<Rect>emptyList());
+    }
+
+    // The phone's bars came back while a level is being played: away again, before a thumb can land on them.
+    private static final long BARS_MS = 60;
+    private boolean barsUp = false;
+    private long barsSince = 0;
+    private int barsCount = 0;
+    private final Runnable barsAway = () -> { if (guarding && resumed) hideSystemBars(); };
+
+    private void onBars(boolean up) {
+        if (up == barsUp) return;
+        barsUp = up;
+        if (!up || !guarding) return;
+        idle.removeCallbacks(barsAway);
+        idle.postDelayed(barsAway, BARS_MS);
+        long now = SystemClock.elapsedRealtime();                     // again and again: perhaps someone wants to leave
+        if (now - barsSince > 8000) { barsSince = now; barsCount = 0; }
+        if (++barsCount == 4) toast("To leave the game, tap the gear first");
     }
 
     private void run(String js) {
@@ -405,8 +427,10 @@ public class MainActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 30) {
             WindowInsetsController c = w.getInsetsController();
             if (c != null) {
+                // Playing: a swipe shows the bars the plain way, which the app hears about (onBars) and can undo. Otherwise
+                // they float over the game for a few seconds, as usual in full-screen apps, and the app is not told.
+                c.setSystemBarsBehavior(guarding ? WindowInsetsController.BEHAVIOR_DEFAULT : WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
                 c.hide(WindowInsets.Type.systemBars());
-                c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
             }
         } else {
             w.getDecorView().setSystemUiVisibility(
