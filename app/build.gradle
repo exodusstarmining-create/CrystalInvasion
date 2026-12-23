@@ -17,8 +17,8 @@ android {
         targetSdk 36
         // Raise both for every update sent to Google Play. versionName must match the game's own version
         // (const VERSION in index.html); the build on GitHub stops with an error when they differ.
-        versionCode 4
-        versionName '0.26'
+        versionCode 5
+        versionName '0.27'
 
         resValue 'string', 'admob_app_id', ci('admobAppId')
         resValue 'string', 'games_project_id', ci('gamesProjectId') ?: '0'

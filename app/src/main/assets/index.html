@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05060c">
 <title>Crystal Invasion</title>
 <meta name="claude:search" content="Crystal Invasion, a phone arcade game with endless levels: slide a cannon and swipe up to fire crystals into turning rings of colored gems, break big groups, and shatter the Mother Crystal above them. Match-color shooter with combos, power-ups, boss levels, trophies and music on a dark space background.">
-<!-- Crystal Invasion, version 0.26. A game by Stephen Seachord.
+<!-- Crystal Invasion, version 0.27. A game by Stephen Seachord.
      The game is this page; the pictures are in the art folder and the music in the music folder. -->
 <style>
 :root{color-scheme:dark}
@@ -71,15 +71,18 @@ table.scores th{font-size:15px;color:#7f89aa;font-weight:600;letter-spacing:.5px
 .dots{display:flex;justify-content:center;gap:10px;margin:2px 0 6px}.dots i{width:11px;height:11px;border-radius:50%;background:#2e3657}.dots i.on{background:#8fb0ff}
 .foot{position:sticky;bottom:-18px;margin:6px -18px -18px;padding:10px 18px 16px;background:linear-gradient(rgba(18,22,38,0),#121626 30%);box-shadow:0 8px 0 #121626}
 @media (hover:none) and (pointer:coarse){.keysOnly{display:none}}
-/* High scores: the big red button */
-button.dnh{display:block;width:84%;max-width:320px;min-width:0;height:72px;margin:18px auto 8px;padding:0 12px;font-size:25px;font-weight:900;letter-spacing:1px;line-height:1.2;
-  background:radial-gradient(circle at 50% 30%,#ff7676,#dc2433 58%,#99101e);border:3px solid #5c0711;border-radius:44px;
-  box-shadow:0 6px 0 #5c0711,0 10px 22px rgba(255,40,60,.35);text-shadow:0 2px 3px rgba(0,0,0,.45);transition:transform .08s}
-button.dnh:active{transform:translateY(4px);box-shadow:0 2px 0 #5c0711,0 5px 14px rgba(255,40,60,.35)}
+/* High scores: a World scores button for each difficulty, and the red button, all one size (0.27) */
+.card p.worldHead{font-size:20px;font-weight:700;color:#fff;margin:10px 0 2px}
+.four{flex-wrap:wrap;gap:0 9px}.pair.four button{flex:1 1 40%}.pair.four button,.pair button.dnh{height:54px;padding:0 6px;margin:6px 0}
+.dnhRow{align-items:center;margin-top:6px}.pair button.dnh{flex:0 0 calc(50% - 4.5px)}
+button.dnh{font-size:19px;font-weight:900;letter-spacing:.4px;line-height:1.15;
+  background:radial-gradient(circle at 50% 30%,#ff7676,#dc2433 58%,#99101e);
+  box-shadow:0 4px 0 #5c0711,0 8px 18px rgba(255,40,60,.35);text-shadow:0 2px 3px rgba(0,0,0,.45);transition:transform .08s}
+button.dnh:active{transform:translateY(3px);box-shadow:0 1px 0 #5c0711,0 5px 14px rgba(255,40,60,.35)}
 button.dnh.hot{animation:dnhShake .38s}
-button.dnh.two{font-size:23px;line-height:1.15}
-.card p.dnhLabel{font-size:18px;font-weight:700;color:#ff9a9a;margin:2px 0 8px;line-height:1.3}
-button.dnh.gone{background:#3a3f55;border-color:#262a3a;box-shadow:0 6px 0 #262a3a;text-shadow:none}
+button.dnh.two{font-size:16.5px;letter-spacing:0}
+.card p.dnhLabel{flex:1;min-width:0;font-size:17px;font-weight:700;color:#ff9a9a;margin:0;line-height:1.25;text-align:left}
+button.dnh.gone{background:#3a3f55;box-shadow:0 4px 0 #262a3a;text-shadow:none}
 @keyframes dnhShake{0%,100%{transform:none}20%{transform:translateX(-9px) rotate(-3deg)}40%{transform:translateX(8px) rotate(2deg)}60%{transform:translateX(-6px) rotate(-1deg)}80%{transform:translateX(4px)}}
 /* 0.19: the menu's third row holds three buttons, and the Trophies list */
 .trio button{font-size:19px;padding-left:4px;padding-right:4px}
@@ -102,7 +105,7 @@ a.btn{box-sizing:border-box;font-size:21px;font-weight:600;color:#fff;background
 .gems button,.gems a.btn{position:relative;isolation:isolate;background:none;border-color:transparent;box-shadow:none;border-radius:0;text-shadow:0 1px 1px rgba(0,0,0,.55),0 0 8px rgba(0,0,0,.35);
   --g:url(art/btn_blue.webp);--e:17px;-webkit-tap-highlight-color:transparent;transition:transform .07s}
 .gems button::before,.gems a.btn::before{content:"";position:absolute;inset:0;z-index:-1;border:var(--e) solid transparent;border-image:var(--g) 37 fill / var(--e) stretch;filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
-.gems button.opt::before{inset:-2px}.gems button.dnh::before{inset:-3px}
+.gems button.opt::before{inset:-2px}
 .gems button.big{--e:21px}.gems button.big::before{filter:drop-shadow(0 3px 2px rgba(0,0,0,.45)) drop-shadow(0 2px 12px rgba(60,120,255,.5))}
 .gems button.alt,.gems a.btn,.gems button.opt,.gems .playRow.two #btnStart{--g:url(art/btn_dark.webp)}
 .gems button.opt.sel{background:none;border-color:transparent;--g:url(art/btn_blue.webp)}.gems button.opt.sel::after{color:#fff}
@@ -110,7 +113,7 @@ a.btn{box-sizing:border-box;font-size:21px;font-weight:600;color:#fff;background
 .gems button.alt:not(.wide):not(.big){--g:url(art/btn_dark_s.webp)!important}
 .gems .playRow.two .big{--g:url(art/btn_blue_s.webp)}.gems .playRow.two #btnStart{background:none;--g:url(art/btn_dark_s.webp)}.gems .playRow.two #btnStart::before{filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
 .gems .playRow.two #btnStart.warn{background:none;--g:url(art/btn_red_s.webp)}
-.gems button.dnh{--g:url(art/btn_red.webp);--e:21px}.gems button.dnh::before{filter:drop-shadow(0 4px 2px rgba(0,0,0,.5)) drop-shadow(0 2px 12px rgba(255,50,70,.45))}
+.gems button.dnh{--g:url(art/btn_red_s.webp)}.gems button.dnh::before{filter:drop-shadow(0 4px 2px rgba(0,0,0,.5)) drop-shadow(0 2px 12px rgba(255,50,70,.45))}
 .gems button.dnh.gone{background:none;--g:url(art/btn_grey.webp)}.gems button.dnh.gone::before{filter:drop-shadow(0 4px 2px rgba(0,0,0,.5))}
 .gems button.dnh:active{box-shadow:none}
 .gems button:active,.gems a.btn:active{transform:translateY(2px) scale(.985)}
@@ -119,7 +122,7 @@ a.btn{box-sizing:border-box;font-size:21px;font-weight:600;color:#fff;background
 .gems button.big::after{content:"";position:absolute;inset:3px;pointer-events:none;clip-path:polygon(15px 0,calc(100% - 15px) 0,100% 15px,100% calc(100% - 15px),calc(100% - 15px) 100%,15px 100%,0 calc(100% - 15px),0 15px);
   background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.12) 46%,rgba(255,255,255,.5) 50%,rgba(255,255,255,.12) 54%,transparent 58%) 130% 0/300% 100% no-repeat;animation:glint 6s ease-in-out infinite}
 @keyframes glint{0%,72%{background-position:130% 0}100%{background-position:-30% 0}}
-@media (max-width:384px){.gems .pair:not(.trio) button{font-size:19px}.gems .trio button{font-size:18px}.gems .playRow.two button.big{font-size:24px}}
+@media (max-width:384px){.gems .pair:not(.trio) button:not(.dnh){font-size:19px}button.dnh{font-size:17.5px}button.dnh.two{font-size:15.5px}.gems .trio button{font-size:18px}.gems .playRow.two button.big{font-size:24px}}
 @media (prefers-reduced-motion:reduce){.gems button.big::after{animation:none}}
 #adTop{display:none;position:fixed;left:0;right:0;top:env(safe-area-inset-top);height:50px;background:#0a0e1c;border-bottom:1px solid #182040;color:#3a4468;font-size:11px;letter-spacing:2px;align-items:center;justify-content:center;z-index:5}
 body.ad #adTop{display:flex}
@@ -128,7 +131,8 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 #toast.on{opacity:1}#toast.mid{bottom:46%}
 @media (max-height:640px){.card{padding:13px 15px}.card h2{margin:0 0 8px}button{padding:12px 16px;margin:5px 4px}button.big{padding:13px;font-size:28px}.pair button{margin:5px 0}
   button.opt{padding:13px 14px;margin:8px 0}.foot{bottom:-13px;margin:4px -15px -13px;padding:8px 15px 12px}.row{margin:9px 0}
-  table.scores td,table.scores th{padding:7px 5px}button.dnh{height:62px;margin:12px auto 6px}.card p.dnhLabel{margin:0 0 4px}#scoreNote{margin:6px 0}}
+  table.scores td,table.scores th{padding:7px 5px}#scoreNote{margin:5px 0}.card p.worldHead{margin:4px 0 0}.pair.four button,.pair button.dnh{height:46px;margin:4px 0}.dnhRow{margin-top:2px}
+  .four{flex-wrap:nowrap;gap:0 5px}#worldBtns button{flex:1 1 0;font-size:15px;padding:0 2px}#ovScores table.scores td,#ovScores table.scores th{padding:4px 5px}#ovScores table.scores{margin:0}#ovScores h2{font-size:25px;margin:0 0 2px}}   /* no room for two rows */
 </style>
 </head>
 <body>
@@ -197,9 +201,10 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
   <h2>High scores</h2>
   <table class="scores"><thead><tr><th>Difficulty</th><th>Best score</th><th>Level</th></tr></thead><tbody id="scoreRows"></tbody></table>
   <p class="sub" id="scoreNote"></p>
-  <button id="btnReset" class="dnh">DO NOT HIT</button>
-  <p class="dnhLabel" id="dnhLabel">Deletes all your high scores</p>
-  <div class="pair"><button id="btnScoresBack" class="alt">Back</button><button id="btnWorld" class="world">World scores</button></div>
+  <p class="worldHead">World scores</p>
+  <div class="pair four" id="worldBtns"></div>
+  <div class="pair dnhRow"><button id="btnReset" class="dnh">DO NOT HIT</button><p class="dnhLabel" id="dnhLabel">Deletes all your high scores</p></div>
+  <button id="btnScoresBack" class="alt wide">Back</button>
 </div></div>
 
 <div id="ovTrophies" class="ov"><div class="card">
@@ -212,7 +217,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 <div id="ovAbout" class="ov"><div class="card">
   <h1>Crystal Invasion</h1>
   <p>A game by Stephen Seachord</p>
-  <p class="sub" id="verTap">Version 0.26</p>
+  <p class="sub" id="verTap">Version 0.27</p>
   <a id="btnPrivacy" class="btn alt link" target="_blank" rel="noopener">Privacy policy</a>
   <a id="btnWeb" class="btn alt link" target="_blank" rel="noopener">Website</a>
   <p class="sub">Thanks for playing!</p>
@@ -257,7 +262,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 'use strict';
 
 // ===== Constants =====================================================================================
-const VERSION = '0.26';
+const VERSION = '0.27';
 const W = 540;                       // the game is laid out on a 540-wide page; the height follows the phone
 let H = 1170;
 const SLOTS = 48, S = 45, L = SLOTS * S;   // each ring is a loop of 48 crystals, 12 of them on screen (a quarter)
@@ -3083,16 +3088,21 @@ $('btnScoresBack').addEventListener('click', showMenu);
 // ===== 0.21: world scores ==============================================================================
 // The phone's own score boards: Google Play Games on Android, Game Center on iPhone, one board per difficulty. The app
 // around the game keeps them; the game only hands over a new best and asks for the boards to be shown. On a web page
-// there are no boards, so the button says so.
+// there are no boards, so the button says so. 0.27: High scores has a button for each difficulty's board.
 // 0.23: scores made with changed developer settings stay on this phone, so the world scores are fair.
 const OWN_KEYS = new Set([...PREFS.map(f => f.k), 'adSpace', 'art']);   // the player's own choices, and looks: these don't matter
 function stockRules() { return !devMode && FIELDS.every(f => !f.k || OWN_KEYS.has(f.k) || SET[f.k] === DEF[f.k]); }
 function sendScore(m, v) { const A = window.CIApp; if (A && A.submitScore) { try { A.submitScore(m, v); } catch (e) {} } }
-$('btnWorld').addEventListener('click', () => {
-  const A = window.CIApp;
-  if (A && A.showScores) { try { A.showScores(mode); return; } catch (e) {} }
-  toast('World scores open in the phone app');
-});
+for (const m of MODE_KEYS) {
+  const b = document.createElement('button');
+  b.id = 'btnWorld_' + m; b.className = 'world'; b.textContent = MODES[m].name; b.setAttribute('aria-label', 'World scores: ' + MODES[m].name);
+  b.addEventListener('click', () => {
+    const A = window.CIApp;
+    if (A && A.showScores) { try { A.showScores(m); return; } catch (e) {} }
+    toast('World scores open in the phone app');
+  });
+  $('worldBtns').appendChild(b);
+}
 $('btnAbout').addEventListener('click', () => openScreen('ovAbout'));
 $('btnAboutBack').addEventListener('click', showMenu);
 $('btnPauseResume').addEventListener('click', resumeGame);
