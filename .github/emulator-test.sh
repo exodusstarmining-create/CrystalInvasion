@@ -50,7 +50,7 @@ adb shell am start -n $ACT > /dev/null 2>&1; sleep 2; page "__ci.state==='play'&
 page "document.getElementById('btnPauseMenu').click(); document.getElementById('btnPrefs').click(); document.getElementById('btnPriv').click()" > /dev/null; sleep 2
 shot 6-privacy-settings; note privacy "$(page "JSON.stringify(__ci.priv)")"
 page "document.getElementById('p_ads').click()" > /dev/null; sleep 8; shot 7-personalized-off; note "ads off" "$(page "JSON.stringify(__ci.priv)")"
-page "document.getElementById('btnPrivBack').click(); document.getElementById('btnPrefsBack').click(); document.getElementById('btnScores').click(); document.getElementById('btnWorld').click()" > /dev/null; sleep 1; shot 8-world-scores
+page "document.getElementById('btnPrivBack').click(); document.getElementById('btnPrefsBack').click(); document.getElementById('btnScores').click(); document.getElementById('btnWorld').click()" > /dev/null; sleep 7; shot 8-world-scores; note "world scores opened" "$(top)"
 adb shell input keyevent KEYCODE_BACK; sleep 1; page "document.getElementById('btnAbout').click(); document.getElementById('btnPrivacy').click()" > /dev/null; sleep 6; shot 9-privacy-policy-opens; note "policy link" "$(top)"
 adb shell am start -n $ACT > /dev/null 2>&1; sleep 3; adb shell input keyevent KEYCODE_BACK; sleep 2; adb shell input keyevent KEYCODE_BACK; sleep 3
 note "Back on the menu" "$(top) | still ready: process $(adb shell pidof $PKG | tr -d '\r')"
