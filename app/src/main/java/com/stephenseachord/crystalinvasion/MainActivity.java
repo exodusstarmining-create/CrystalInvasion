@@ -6,6 +6,7 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.graphics.Insets;
+import android.graphics.Rect;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -44,6 +45,7 @@ import org.json.JSONObject;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -65,6 +67,7 @@ public class MainActivity extends Activity {
 
     private FrameLayout root;          // the whole screen, clear of the camera cut-out
     private FrameLayout stage;         // everything below the banner: the game
+    private boolean guarding = false;  // the thumb's half of the screen is kept free of Android's sideways gestures
     private BannerAds ads;
     private WorldScores scores;
     private WebView web;
@@ -116,6 +119,7 @@ public class MainActivity extends Activity {
         column.addView(strip, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, Math.round((BANNER_DP + GAP_DP) * dp)));
         stage = new FrameLayout(this);
         column.addView(stage, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        stage.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> { if (guarding && (r - l != or - ol || b - t != ob - ot)) guardGestures(true); });
         root.addView(column, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         setContentView(root);
         // The game stays clear of the camera cut-out; the strip there is the dark sky colour.
@@ -223,10 +227,29 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> ads.setPersonal(on));
         }
 
+        /** A level started or stopped being played (pause, menu, level cleared). */
+        @JavascriptInterface
+        public void setPlaying(boolean on) {
+            runOnUiThread(() -> guardGestures(on));
+        }
+
         @JavascriptInterface
         public void showConsent() {
             runOnUiThread(() -> ads.showConsent());
         }
+    }
+
+    /**
+     * While a level is being played, the lower half of the screen is for the thumb. Android's own sideways gestures
+     * there (Back from the sides, and jumping to the last app along the bottom) are switched off. Swiping up for the
+     * home screen always works, and on menus and in a pause everything is as usual.
+     */
+    private void guardGestures(boolean playing) {
+        guarding = playing;
+        if (Build.VERSION.SDK_INT < 29) return;
+        int w = stage.getWidth(), h = stage.getHeight();
+        stage.setSystemGestureExclusionRects(playing && h > 0
+                ? Collections.singletonList(new Rect(0, h / 2, w, h)) : Collections.<Rect>emptyList());
     }
 
     private void run(String js) {
@@ -431,6 +454,7 @@ public class MainActivity extends Activity {
     /** A new page in place of one that stopped. */
     private void restartPage() {
         reloadOnResume = false;
+        guardGestures(false);
         makeWebView();
         load(usedFallback ? FALLBACK : START);
     }

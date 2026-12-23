@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05060c">
 <title>Crystal Invasion</title>
 <meta name="claude:search" content="Crystal Invasion, a phone arcade game with endless levels: slide a cannon and swipe up to fire crystals into turning rings of colored gems, break big groups, and shatter the Mother Crystal above them. Match-color shooter with combos, power-ups, boss levels, trophies and music on a dark space background.">
-<!-- Crystal Invasion, version 0.23. A game by Stephen Seachord.
+<!-- Crystal Invasion, version 0.24. A game by Stephen Seachord.
      The game is this page; the pictures are in the art folder and the music in the music folder. -->
 <style>
 :root{color-scheme:dark}
@@ -188,7 +188,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 <div id="ovAbout" class="ov"><div class="card">
   <h1>Crystal Invasion</h1>
   <p>A game by Stephen Seachord</p>
-  <p class="sub" id="verTap">Version 0.23</p>
+  <p class="sub" id="verTap">Version 0.24</p>
   <a id="btnPrivacy" class="btn alt link" target="_blank" rel="noopener">Privacy policy</a>
   <a id="btnWeb" class="btn alt link" target="_blank" rel="noopener">Website</a>
   <p class="sub">Thanks for playing!</p>
@@ -233,7 +233,7 @@ body.ad #wrap{padding-top:calc(env(safe-area-inset-top) + 50px)}
 'use strict';
 
 // ===== Constants =====================================================================================
-const VERSION = '0.23';
+const VERSION = '0.24';
 const W = 540;                       // the game is laid out on a 540-wide page; the height follows the phone
 let H = 1170;
 const SLOTS = 48, S = 45, L = SLOTS * S;   // each ring is a loop of 48 crystals, 12 of them on screen (a quarter)
@@ -2003,6 +2003,7 @@ function frame(now) {
   else if (state === 'title') menuT += rdt;
   else if (state !== 'paused') update(rdt);
   render();
+  if (IN_APP) tellPlaying();
   if (AC) musicTick();
   if (demoOn) drawDemo(demoHold ? 0 : rdt);
   requestAnimationFrame(frame);
@@ -2698,6 +2699,7 @@ cv.addEventListener('pointerdown', e => {
   const zone = zoneAt(p);
   if (zone === 'gear') { pauseGame(); return; }
   if (p.y < 66) return;                                     // the score bar does nothing
+  edgeTouch(e);
   if (e.isPrimary) resetTouches();                          // a first finger: forget any touch whose end we never heard
   touches.set(e.pointerId, { x0: p.x, y0: p.y, t0: p.t, moved: 0, zone, dragging: false, s: [p],
     px: p.x, py: p.y, pt: p.t, armed: true, hx: p.x, hy: p.y, fired: false, lastShot: -1e9 });
@@ -3110,7 +3112,7 @@ for (const [id, k] of [['btnPrivacy', 'privacy'], ['btnWeb', 'web'], ['btnPrivac
 // ===== 0.23: inside the phone app ======================================================================
 // The Android and iPhone apps show this page under their own banner and put window.CIApp on it:
 //   haptic('30,40,60')  submitScore(mode, score)  showScores(mode)  openUrl(address)
-//   getPrivacy()  setPersonalAds(on)  showConsent()
+//   getPrivacy()  setPersonalAds(on)  showConsent()  setPlaying(on)
 // and they call the functions below. None of it exists on a web page, where the game works as before.
 const IN_APP = !!window.CIApp;
 let priv = { personal: true, locked: false, consent: false };   // locked: the store says the player is under 18
@@ -3126,6 +3128,15 @@ $('p_ads').addEventListener('change', () => { priv.personal = $('p_ads').checked
 $('btnConsent').addEventListener('click', () => { try { window.CIApp.showConsent(); } catch (e) {} });
 $('btnPrivBack').addEventListener('click', () => openPrefs(prefsFrom));
 window.ciToast = msg => toast(String(msg));
+// 0.24: while you play, the app keeps the phone's own sideways gestures off the lower half of the screen, where the thumb
+// steers. A touch that starts on the very bottom edge still belongs to the phone, so after a few of those, say so.
+let toldPlaying = false, edgeTouches = 0;
+const EDGE_PX = 24;
+function tellPlaying() {
+  const p = state === 'play'; if (p === toldPlaying) return;
+  toldPlaying = p; try { window.CIApp.setPlaying(p); } catch (e) {}
+}
+function edgeTouch(e) { if (IN_APP && innerHeight - e.clientY < EDGE_PX && ++edgeTouches === 3) toast('Slide a little higher: the bottom edge belongs to the phone'); }
 window.ciPause = () => { if (state === 'play') pauseGame(); if (AC) { try { AC.suspend(); } catch (e) {} } };
 window.ciResume = () => { if (AC) { try { AC.resume(); } catch (e) {} } };
 // The phone's Back button or gesture. true: the game did something with it; false: on the main menu, so the app steps aside.

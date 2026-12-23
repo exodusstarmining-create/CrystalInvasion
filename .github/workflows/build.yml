@@ -1,20 +1,20 @@
 # Builds the Google Play file for Crystal Invasion every time the main branch changes (or when started by hand
 # from the Actions tab), tries the app on an Android phone emulator, and puts the results on the
-# "build-output" branch: the app bundle (.aab, unsigned: it is signed with the upload key outside GitHub)
+# "gesture-output" branch: the app bundle (.aab, unsigned: it is signed with the upload key outside GitHub)
 # and its fingerprint, Android's own checks of the app (lint), screenshots from the emulator, and its log.
-name: Build for Google Play
+name: Gesture test
 
 on:
   push:
-    branches: [ main ]
+    branches: [ gesture-test ]
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# One build at a time: a newer change replaces a build still running (both would write the build-output branch).
+# One build at a time: a newer change replaces a build still running (both would write the gesture-output branch).
 concurrency:
-  group: build-output
+  group: gesture-output
   cancel-in-progress: true
 
 jobs:
@@ -54,25 +54,7 @@ jobs:
           exit 0
 
       - name: Build the app bundle and a test copy of the app
-        run: ./gradlew --no-daemon bundleRelease assembleDebug
-
-      - name: Keep the app bundle as built, with its fingerprint
-        shell: bash
-        run: |
-          mkdir -p /tmp/out
-          cp app/build/outputs/bundle/release/app-release.aab /tmp/out/crystal-invasion-unsigned.aab
-          cd /tmp/out && sha256sum crystal-invasion-unsigned.aab > crystal-invasion-unsigned.aab.sha256
-          echo "::notice title=bundle::$(cut -c1-64 crystal-invasion-unsigned.aab.sha256) $(stat -c %s crystal-invasion-unsigned.aab) bytes"
-
-      - name: Android's own checks of the app (lint)
-        continue-on-error: true
-        shell: bash
-        run: |
-          RC=0; ./gradlew --no-daemon lintRelease > /tmp/lint.log 2>&1 || RC=$?
-          echo "::notice title=lint run::exit $RC $(tail -3 /tmp/lint.log | tr '\n' ' ' | cut -c1-300)"
-          python3 .github/lint-summary.py app/build/reports/lint-results-release.xml
-          mkdir -p /tmp/out/lint
-          cp app/build/reports/lint-results-release.* /tmp/out/lint/ 2>/dev/null || true
+        run: ./gradlew --no-daemon assembleDebug
 
       - name: Let the emulator use the processor directly
         if: ${{ !contains(github.event.head_commit.message, '[quick]') }}
@@ -92,9 +74,9 @@ jobs:
           profile: pixel_6
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: bash .github/emulator-test.sh
+          script: bash .github/gesture-test.sh
 
-      - name: Put the results on the build-output branch
+      - name: Put the results on the gesture-output branch
         if: always()
         shell: bash
         env:
@@ -111,12 +93,12 @@ jobs:
           fi
           echo "${GITHUB_SHA}" > /tmp/out/built-from-commit.txt
           cd /tmp/out
-          git init -q -b build-output
+          git init -q -b gesture-output
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add -A
           git commit -q -m "Build of ${GITHUB_SHA}"
-          OUT=$(git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" build-output 2>&1); RC=$?
+          OUT=$(git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gesture-output 2>&1); RC=$?
           OUT="${OUT//$TOKEN/***}"
           echo "::notice title=push::rc=$RC $(echo "$OUT" | tr '\n' ' ' | cut -c1-900)"
           exit $RC
