@@ -1,0 +1,7 @@
+phones: iphone-se:com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-new:com.apple.CoreSimulator.SimDeviceType.iPhone-17:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-duo:com.apple.CoreSimulator.SimDeviceType.iPhone-Duo:com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4 
+iphone-duo-open: page {"size":"951x579@3","safe":[0,0,0,0],"canvas":{"x":313,"y":0,"width":325,"height":579,"top":0,"right":638,"bottom":579,"left":313},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-duo-open: menu after 6234 ms, 206 frames in 5025 ms
+iphone-duo-open: app: store age range: unknown (no answer in time)
+iphone-duo-open: app: banner showing (Google's test ad), personalized: true
+iphone-duo-open: app: no touch for two minutes: the screen may lock as usual
+iphone-duo-open: last state: state {"state":"play","on":"","level":1,"score":0,"lives":1,"shots":0,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
