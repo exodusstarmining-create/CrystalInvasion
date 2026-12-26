@@ -1,0 +1,119 @@
+12-26 21:16:14.829   522   553 I ActivityManager: Start proc 3231:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.stephenseachord.crystalinvasion/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 21:16:15.053   522   553 I ActivityManager: Start proc 3272:com.google.android.webview:webview_service/u0a135 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-26 21:16:15.482  3231  3231 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 21:16:17.128   522  2075 I ActivityManager: Start proc 3487:com.google.android.webview:webview_apk/u0a135 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-26 21:16:17.253  2959  2959 I CrystalInvasion: store age range: unknown (-6: Age Signals Error: -6)
+12-26 21:16:17.944  3231  3351 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-26 21:16:18.318  3487  3565 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-26 21:16:21.614  2959  3702 W crystalinvasion: Verification of org.chromium.net.CronetEngine$Builder org.chromium.net.impl.HttpEngineNativeProvider.createBuilder() took 146.098ms (260.10 bytecodes/s) (2664B approximate peak alloc)
+12-26 21:16:27.598  2959  3953 W crystalinvasion: Long monitor contention with owner ThreadPoolForeg (3949) at android.net.connectivity.org.chromium.net.AndroidCertVerifyResult android.net.connectivity.org.chromium.net.X509Util.verifyServerCertificates(byte[][], java.lang.String, java.lang.String)(X509Util.java:597) waiters=0 in void android.net.connectivity.org.chromium.net.X509Util.ensureInitialized() for 187ms
+12-26 21:16:38.711  2959  2959 I CrystalInvasion: banner showing (Google's test ad), personalized: true
+12-26 21:16:59.069  4464  5041 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@7cdc24c
+12-26 21:17:28.909  2959  2959 I CrystalInvasion: new best on medium: 12144000
+12-26 21:17:40.401  2959  3573 W chromium: [WARNING:sync_reader.cc(175)] ASR: No room in socket buffer.: Broken pipe (32)
+12-26 21:17:57.860  2959  3573 W chromium: [WARNING:sync_reader.cc(175)] ASR: No room in socket buffer.: Broken pipe (32)
+12-26 21:18:01.416  2959  2959 I CrystalInvasion: bars hidden again after 2
+12-26 21:18:11.012  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:18:11.312  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:18:20.156  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:18:36.763  2959  2959 I CrystalInvasion: bars hidden again after 2
+12-26 21:18:45.599  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:18:45.949  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:18:55.102  2959  2959 I CrystalInvasion: bars hidden again after 1
+12-26 21:19:05.004  2959  2959 I CrystalInvasion: new best on medium: 21858000
+12-26 21:19:09.158  2959  2959 I CrystalInvasion: personalized ads: off
+12-26 21:19:12.939  2959  2959 I CrystalInvasion: banner showing (Google's test ad), personalized: false
+12-26 21:19:28.803   833   867 V WindowManagerShell: Transition requested: android.os.BinderProxy@1aab424 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://www.exodusstar.com/... flg=0x10800000 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=234866 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@69db8d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{a05a142 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 21:19:29.081   522  1864 I ActivityTaskManager: START u0 {cmp=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10149 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-26 21:19:29.214  2764  2764 D MainContentCaptureSession: handleScheduleFlush(act:com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-26 21:19:29.222   522  1869 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@79b7acf, mPriority=-1, mIsAnimationCallback=false}
+12-26 21:19:29.222   522  1869 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7b88c5c, mPriority=0, mIsAnimationCallback=false}
+12-26 21:19:29.713   522   542 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity for user 0: +824ms
+12-26 21:19:29.713   522   542 V WindowManager: Sent Transition #27 createdAt=12-26 21:19:28.792 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://www.exodusstar.com/... flg=0x10800000 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=234866 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ce1924 Task{740d685 #9 type=standard A=10149:com.android.chrome}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{941dc8d com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 21:19:29.735  2764  2764 D MainContentCaptureSession: Destroying session (ctx=org.chromium.chrome.browser.document.ChromeLauncherActivity@9e481f5, id=-1045238558) with 0 event(s) for pkg:com.android.chrome [state=0 (UNKNOWN), disabled=false]
+12-26 21:19:30.239  2764  2764 I chromium: [INFO:policy_logger.cc(142)] :components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc(272) Deferring CBCM Controller Initialization until it is unblocked.
+12-26 21:19:30.240   522   553 I ActivityManager: Start proc 7209:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai0 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 21:19:30.256   522   553 I ActivityManager: Start proc 7223:com.android.chrome:privileged_process0/u0a149 for service {com.android.chrome/org.chromium.content.app.PrivilegedProcessService0}
+12-26 21:19:30.261  7209  7209 I cr_SplitCompatApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 isIsolated=true
+12-26 21:19:31.397   522   551 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-26 21:19:31.397   522   551 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-26 21:19:31.397   522   551 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-26 21:19:35.345   522  2727 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a5686dc, mPriority=-1, mIsAnimationCallback=false}
+12-26 21:19:41.420  2764  2764 W chromium: [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5225
+12-26 21:19:41.538   522  1990 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1514340, mPriority=0, mIsAnimationCallback=false}
+12-26 21:19:41.552  2959  7291 W chromium: [WARNING:sync_reader.cc(175)] ASR: No room in socket buffer.: Broken pipe (32)
+12-26 21:19:41.756   522   553 I ActivityManager: Start proc 7305:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0ai1 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1}
+12-26 21:19:41.791  2764  2764 W chromium: [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5398
+12-26 21:19:41.863  2764  2764 W chromium: [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5112
+12-26 21:19:42.242   522   553 I ActivityManager: Start proc 7316:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0ai2 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2}
+12-26 21:19:42.250   522   553 I ActivityManager: Start proc 7322:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0ai3 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3}
+12-26 21:19:42.259  7305  7305 I cr_SplitCompatApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 isIsolated=true
+12-26 21:19:42.287  7316  7316 I cr_SplitCompatApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 isIsolated=true
+12-26 21:19:42.300  7322  7322 I cr_SplitCompatApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3 isIsolated=true
+12-26 21:19:42.302  7305  7331 I chromium: [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-26 21:19:42.306   522   889 I ActivityManager: Killing 7305:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0a149i-8999 (adj 0): isolated not needed
+12-26 21:19:42.334   522  2075 I ActivityManager: Killing 7316:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0a149i-8998 (adj 0): isolated not needed
+12-26 21:19:42.340  7322  7350 I chromium: [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-26 21:19:42.350   522  2075 W ActivityManager: Exception when unbinding service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3
+12-26 21:19:42.351   522  2075 I ActivityManager: Killing 7322:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0a149i-8997 (adj 905): isolated not needed
+12-26 21:19:44.110   522  2727 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3d9185c, mPriority=-1, mIsAnimationCallback=false}
+12-26 21:19:48.419  7381  7381 W chromium: [1226/211948.418890:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424071:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424337:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424554:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424661:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424751:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424837:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.424  7381  7381 W chromium: [1226/211948.424922:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425005:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425091:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425174:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425258:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425395:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425602:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.425  7381  7381 W chromium: [1226/211948.425842:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426081:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426232:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426402:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426552:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426706:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.426  7381  7381 W chromium: [1226/211948.426852:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.427  7381  7381 W chromium: [1226/211948.427012:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.427  7381  7381 W chromium: [1226/211948.427183:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.427  7381  7381 W chromium: [1226/211948.427369:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.427  7381  7381 W chromium: [1226/211948.427585:WARNING:process_reader_linux.cc(95)] sched_getscheduler: Permission denied (13)
+12-26 21:19:48.434  7381  7381 E chromium: [1226/211948.434121:ERROR:ptrace_client.cc(363)] Broker Open: access denied
+12-26 21:19:48.499  7381  7381 E chromium: [1226/211948.499443:ERROR:socket.cc(182)] incorrect payload size 0
+12-26 21:19:48.733  3231  3475 F DEBUG   : Cmdline: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 21:19:48.733  3231  3475 F DEBUG   : pid: 3231, tid: 3475, name: Chrome_ChildIOT  >>> com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 <<<
+12-26 21:19:48.777   522   887 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 3231) has died: fg  BTOP
+12-26 21:19:48.777   522   887 W ActivityManager: Scheduling restart of crashed service com.stephenseachord.crystalinvasion/org.chromium.content.app.SandboxedProcessService0:0 in 1000ms for connection
+12-26 21:19:48.786  2959  2959 E chromium: [ERROR:aw_browser_terminator.cc(156)] Renderer process (3231) crash detected (code 5).
+12-26 21:19:48.790  2959  2959 W CrystalInvasion: page process gone, crashed=true
+12-26 21:19:48.832   522   553 I ActivityManager: Start proc 7384:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0i1 for  {com.stephenseachord.crystalinvasion/org.chromium.content.app.SandboxedProcessService0:1}
+12-26 21:19:48.864  7384  7384 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1
+12-26 21:19:48.884  2959  3252 E chromium: [ERROR:directory_reader_posix.cc(42)] opendir /data/user/0/com.stephenseachord.crystalinvasion/cache/WebView/Crashpad/attachments/2d8477cd-15db-4c71-be75-85d0d733876a: No such file or directory (2)
+12-26 21:19:49.150  7384  7396 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-26 21:19:52.539  2959  2959 W cr_AwContents: 	at org.chromium.android_webview.AwContents.m(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:10)
+12-26 21:19:52.539  2959  2959 W cr_AwContents: 	at org.chromium.android_webview.AwContents.h(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:2)
+12-26 21:19:52.539  2959  2959 W cr_AwContents: 	at com.android.webview.chromium.WebViewChromium.evaluateJavaScript(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:37)
+12-26 21:20:06.899   522  1938 I ActivityManager: Killing 7384:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0a192i1 (adj 0): isolated not needed
+12-26 21:20:06.927   522  1990 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7e4e062, mPriority=0, mIsAnimationCallback=false}
+12-26 21:20:07.972   522   553 I ActivityManager: Start proc 7486:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {com.stephenseachord.crystalinvasion/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 21:20:07.986  7486  7486 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 21:20:08.496  7453  7453 I CrystalInvasion: store age range: unknown (-6: Age Signals Error: -6)
+12-26 21:20:08.547   522   887 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9af7ff1, mPriority=-1, mIsAnimationCallback=false}
+12-26 21:20:08.735  7486  7510 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-26 21:20:14.653  7453  7453 I CrystalInvasion: banner showing (Google's test ad), personalized: false
+12-26 21:20:21.396  7486  7486 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:20:21.397   522  1869 I ActivityManager: Killing 7486:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i2 (adj 0): isolated not needed
+12-26 21:20:21.478   522   903 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fb2d483, mPriority=0, mIsAnimationCallback=false}
+12-26 21:20:24.032   522   553 I ActivityManager: Start proc 7715:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i3 for  {com.stephenseachord.crystalinvasion/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 21:20:24.035  7681  7719 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-26 21:20:24.043  7715  7715 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 21:20:24.419  7681  7681 I CrystalInvasion: store age range: unknown (-6: Age Signals Error: -6)
+12-26 21:20:24.538   522  2571 D CoreBackPreview: Window{cb2da9 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7acd66d, mPriority=-1, mIsAnimationCallback=false}
+12-26 21:20:24.614  7681  7681 W CrystalInvasion: consent check: Error making request.
+12-26 21:20:24.723  7715  7735 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-26 21:20:25.992  7681  7681 I CrystalInvasion: no banner now (Exception in CronetUrlRequest: net::ERR_INTERNET_DISCONNECTED, ErrorCode=2, InternalErrorCode=-106, Retryable=false), trying again in 30 s
+12-26 21:20:30.477  2764  7206 W chromium: [WARNING:media_drm_origin_id_manager.cc(243)] Failed to provision origin ID
