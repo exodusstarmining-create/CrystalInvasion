@@ -17,6 +17,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKScript
     private var scores: WorldScores!
     private var active = false
     private var reloadWhenActive = false
+    private var menuShown = false           // the logo has played: now the questions about ads may come
     private var stops: [Date] = []          // times the page stopped in the last minute
 
     // The screen stays on while you play. After two minutes with no touch (the phone put down on the menu, say)
@@ -234,13 +235,26 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKScript
         active = true
         lastTouch = Date()
         keepAwake()
-        ads.resume()
+        if menuShown { ads.resume() } else { waitForMenu(24) }
         scores.sendWaiting()
         if reloadWhenActive {
             reloadWhenActive = false
             openGame()
         } else {
             run("window.ciResume&&window.ciResume()")
+        }
+    }
+
+    /// Apple's and Google's questions wait until the logo has played and the menu is up (at most twelve seconds).
+    private func waitForMenu(_ looks: Int) {
+        webView.evaluateJavaScript("!!(window.__ci&&__ci.state!=='intro')") { [weak self] answer, _ in
+            guard let self = self, self.active, !self.menuShown else { return }
+            if (answer as? Bool) == true || looks <= 0 {
+                self.menuShown = true
+                self.ads.resume()
+            } else {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in self?.waitForMenu(looks - 1) }
+            }
         }
     }
 
@@ -294,7 +308,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKScript
         guard ProcessInfo.processInfo.environment["CI_TEST"] != nil,
               let url = Bundle.main.url(forResource: "citest", withExtension: "js", subdirectory: "Game"),
               let script = try? String(contentsOf: url, encoding: .utf8) else { return }
-        run(script)
+        run((ProcessInfo.processInfo.environment["CI_PLAIN"] == "2" ? "window.CI_AUTO=1;" : "") + script)
     }
 
     /// Test lines go to the file the test names (CI_LOG).

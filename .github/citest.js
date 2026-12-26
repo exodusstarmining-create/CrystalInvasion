@@ -9,6 +9,7 @@
   if (!g) { say('FAIL no game'); return; }
   say('page ' + JSON.stringify({ size: innerWidth + 'x' + innerHeight + '@' + devicePixelRatio, safe: ['top', 'right', 'bottom', 'left'].map(inset), canvas: document.getElementById('cv').getBoundingClientRect().toJSON(),
     version: document.getElementById('verTap').textContent, app: Object.keys(window.CIApp || {}).length, saved: !!localStorage.getItem('ciSave'), scores: g.scores }));
+  if (window.CI_AUTO) setTimeout(() => { if (g.state === 'title') g.startGame(); }, 14000);      // the iPhone Duo run has nobody to press Play
   let last = '';
   setInterval(() => {
     const st = JSON.stringify({ state: g.state, on: [...document.querySelectorAll('.ov.on')].map(e => e.id).join(), level: g.level, score: g.score, lives: g.lives, shots: g.shotsFired,

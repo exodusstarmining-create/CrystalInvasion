@@ -47,7 +47,7 @@ final class PlayTest: XCTestCase {
             if question.exists {
                 shot("02-tracking-question")
                 note("question: " + question.label + " | " + question.buttons.allElementsBoundByIndex.map { $0.label }.joined(separator: " / "))
-                let yes = question.buttons["Allow"]
+                let yes = question.buttons["Allow"].firstMatch
                 (yes.exists ? yes : question.buttons.firstMatch).tap()
                 answered = true
             } else if message.exists {
@@ -94,7 +94,7 @@ final class PlayTest: XCTestCase {
         sleep(1)
         if press("Scores") {
             sleep(1); shot("08-scores")
-            if press("World scores: Insane") { sleep(6); shot("09-world-scores") }
+            if press("World scores: Insane") { usleep(1_200_000); shot("09-world-scores") }
         }
 
         // closed and opened again: the saved game and the choices must still be there
@@ -102,7 +102,8 @@ final class PlayTest: XCTestCase {
         app.launch()
         sleep(9)
         note("asked again after a restart: \(phone.alerts.count > 0)")
-        note("saved game offered: \(app.webViews.buttons["Continue"].firstMatch.exists)")
+        note("saved game offered: \(app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Continue'")).firstMatch.exists)")
+        shot("09b-menu-after-restart")
         if press("Settings"), press("Privacy settings") {
             sleep(1); shot("10-privacy-settings")
             let box = app.webViews.switches.firstMatch.exists ? app.webViews.switches.firstMatch : app.webViews.checkBoxes.firstMatch

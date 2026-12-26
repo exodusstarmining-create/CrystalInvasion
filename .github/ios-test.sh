@@ -1,7 +1,8 @@
 #!/bin/bash
 # Plays the iPhone app on simulated phones: an iPhone SE (home button, short screen), the newest plain iPhone (Dynamic
 # Island, home bar), and the iPhone Duo opened out (with duoctl, see .github/duoctl/README.md).
-# The playing itself is ios/UITests/PlayTest.swift. usage: bash .github/ios-test.sh <derived data folder> <results folder>
+# The playing itself is ios/UITests/PlayTest.swift. PHONE=iphone-se (or -new, -duo) plays on that one only.
+# usage: bash .github/ios-test.sh <derived data folder> <results folder>
 DD="$1"; OUT="$PWD/${2:-ios-results}"; HERE="$(cd "$(dirname "$0")" && pwd)"
 RUNFILE=$(ls "$DD"/Build/Products/*.xctestrun | head -1)
 note() { echo "$*" | tee -a "$OUT/notes.txt"; echo "::notice title=iphone::$(echo "$*" | tr -d '\r' | cut -c1-900)"; }
@@ -33,16 +34,26 @@ play() {   # name, simulator
   note "$1: last state: $(grep '^state ' "$D/page.txt" 2> /dev/null | grep '"state":"play"' | tail -1 | cut -c1-500)"
   grep -E "error:|failed" "$D/test.log" | head -5 | while IFS= read -r l; do note "$1: $l"; done
 }
+# The iPhone Duo opened out: Apple's test tool can't see its inner screen, so the game is started there by itself (CI_PLAIN=2:
+# no questions, and it presses Play) with a picture of the menu and of the game, sideways and upright.
+duo() {
+  local D="$OUT/iphone-duo-open" C="python3 $HERE/duoctl/duoctl -d $1"; mkdir -p "$D"
+  xcrun simctl install "$1" "$DD/Build/Products/Debug-iphonesimulator/CrystalInvasion.app"
+  $C open --duration 1.5 > "$D/open.txt" 2>&1 || { note "iphone-duo: could not open it out: $(tail -1 "$D/open.txt")"; return; }
+  sleep 3
+  SIMCTL_CHILD_CI_TEST=1 SIMCTL_CHILD_CI_PLAIN=2 SIMCTL_CHILD_CI_LOG="$D/page.txt" xcrun simctl launch "$1" com.stephenseachord.crystalinvasion > /dev/null
+  sleep 12; $C screenshot "$D/1-menu.png" > /dev/null 2>&1; sleep 14; $C screenshot "$D/2-playing.png" > /dev/null 2>&1
+  $C rotate portrait > "$D/turn.txt" 2>&1; sleep 4; $C screenshot "$D/3-upright.png" > /dev/null 2>&1
+  $C close --duration 1.5 > /dev/null 2>&1; sleep 4; $C screenshot "$D/4-folded.png" > /dev/null 2>&1
+  while IFS= read -r l; do note "iphone-duo-open: $l"; done < <(grep -E "^(app: |page |FAIL)" "$D/page.txt" | cut -c1-600)
+  note "iphone-duo-open: last state: $(grep '^state ' "$D/page.txt" | tail -1 | cut -c1-400)"
+}
 for SPEC in $PLAN; do
   IFS=: read -r NAME TYPE RUNTIME <<< "$SPEC"
+  [ -z "$PHONE" ] || [ "$PHONE" = "$NAME" ] || continue
   U=$(xcrun simctl create "ci-$NAME" "$TYPE" "$RUNTIME") || { note "$NAME: could not make the simulator"; continue; }
   xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b > /dev/null 2>&1
-  [ "$NAME" = iphone-duo ] || play "$NAME" "$U"
-  if [ "$NAME" = iphone-duo ]; then
-    if python3 "$HERE/duoctl/duoctl" -d "$U" open --duration 1.5 > "$OUT/duo-open.txt" 2>&1; then sleep 2; play iphone-duo-open "$U"
-      python3 "$HERE/duoctl/duoctl" -d "$U" screenshot "$OUT/iphone-duo-open/end.png" > /dev/null 2>&1
-    else note "iphone-duo: could not open it out: $(tail -1 "$OUT/duo-open.txt")"; fi
-  fi
+  if [ "$NAME" = iphone-duo ]; then duo "$U"; else play "$NAME" "$U"; fi
   xcrun simctl shutdown "$U" > /dev/null 2>&1
 done
 exit 0

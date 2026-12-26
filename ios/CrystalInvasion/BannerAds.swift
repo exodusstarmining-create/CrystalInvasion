@@ -64,7 +64,7 @@ final class BannerAds: NSObject, BannerViewDelegate {
         ask.isTaggedForUnderAgeOfConsent = under18
         #if DEBUG
         if ProcessInfo.processInfo.environment["CI_PLAIN"] != nil {     // one test phone plays without Google's test message
-            askTracking { [weak self] in self?.begin() }
+            if ProcessInfo.processInfo.environment["CI_PLAIN"] == "2" { begin() } else { askTracking { [weak self] in self?.begin() } }
             return
         }
         #endif
