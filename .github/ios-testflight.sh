@@ -12,7 +12,25 @@ fi
 mkdir -p ios-results build
 KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
 printf '%s\n' "$ASC_KEY" > "$KEY"
-trap 'rm -f "$KEY"' EXIT
+# The results go on a public branch: blank the account's IDs, any sign-in token and e-mail address in every log first.
+# If that can't be done, the logs are thrown away.
+clean() {
+  rm -f "$KEY"
+  python3 - ios-results <<'PY' || rm -rf ios-results
+import os, re, sys
+hide = [v for v in (os.environ.get(k, "").strip() for k in ("ASC_KEY_ID", "ASC_ISSUER_ID", "ASC_KEY")) if v]
+for folder, _, names in os.walk(sys.argv[1]):
+    for name in names:
+        path = os.path.join(folder, name)
+        text = open(path, encoding="utf-8", errors="replace").read()
+        for v in hide: text = re.sub(re.escape(v), "***", text, flags=re.I)
+        text = re.sub(r"eyJ[\w-]+\.[\w-]+\.[\w-]+", "***", text)
+        text = re.sub(r"-----BEGIN[\s\S]*?-----END[^-]*-----", "***", text)
+        text = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "***", text)
+        open(path, "w", encoding="utf-8").write(text)
+PY
+}
+trap clean EXIT
 AUTH=(-allowProvisioningUpdates -authenticationKeyPath "$KEY" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID")
 
 # the game as players get it: no test script
