@@ -1,0 +1,61 @@
+phones: iphone-se:com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-new:com.apple.CoreSimulator.SimDeviceType.iPhone-17:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-duo:com.apple.CoreSimulator.SimDeviceType.iPhone-Duo:com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4 
+iphone-se: test ended (0)
+iphone-se: Google's message shown
+iphone-se: no tracking question
+iphone-se: play button: true
+iphone-se: bottom-edge swipes: stayed in the game 3 of 3
+iphone-se: home button leaves the game: false
+iphone-se: paused on return: true
+iphone-se: asked again after a restart: false
+iphone-se: saved game offered: false
+iphone-se: DONE
+iphone-se: app: store age range: unknown (no answer in time)
+iphone-se: page {"size":"375x611@2","safe":[0,0,0,0],"canvas":{"x":16,"y":0,"width":343,"height":611,"top":0,"right":359,"bottom":611,"left":16},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-se: app: tracking question: not needed (3)
+iphone-se: music title 87.873 s (made 87.873), join match 0.996
+iphone-se: music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+iphone-se: music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+iphone-se: music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+iphone-se: app: banner showing (Google's test ad), personalized: true
+iphone-se: app: new best on medium: 8574000
+iphone-se: app: Game Center: not available (The requested operation could not be completed because local player has not been authenticated.)
+iphone-se: app: store age range: unknown (not needed here)
+iphone-se: app: tracking question: not needed (3)
+iphone-se: page {"size":"375x611@2","safe":[0,0,0,0],"canvas":{"x":16,"y":0,"width":343,"height":611,"top":0,"right":359,"bottom":611,"left":16},"version":"Version 0.27","app":10,"saved":true,"scores":{"medium":{"score":8574000,"level":1},"biggest":23}}
+iphone-se: app: banner showing (Google's test ad), personalized: true
+iphone-se: app: personalized ads: off
+iphone-se: app: tracking question: not needed (3)
+iphone-se: last state: state {"state":"play","on":"","level":1,"score":8574000,"lives":2,"shots":12,"fps":59,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+iphone-se: 2026-12-26 17:36:24.564 xcodebuild[3714:17469] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-se: 2026-12-26 17:39:24.130 xcodebuild[3714:17469] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-new: test ended (65)
+iphone-new: question: Allow “Crystal Invasion” to track your activity across other companies’ apps and websites? | Ask App Not to Track / Allow / Ask App Not to Track / Allow
+iphone-new: app: store age range: unknown (no answer in time)
+iphone-new: page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-new: last state: 
+iphone-new: 2026-12-26 17:47:12.544 xcodebuild[9108:36531] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-new: /Users/runner/work/CrystalInvasion/CrystalInvasion/ios/UITests/PlayTest.swift:51: error: -[CrystalInvasionUITests.PlayTest testPlay] : Failed to tap "Allow" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x1072144b0>.
+iphone-new: Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' failed (32.838 seconds).
+iphone-new: Test Suite 'PlayTest' failed at 2026-12-26 17:47:42.980.
+iphone-new: Test Suite 'CrystalInvasionUITests.xctest' failed at 2026-12-26 17:47:42.991.
+iphone-duo-open: test ended (65)
+iphone-duo-open: Google's message shown
+iphone-duo-open: Google's message shown
+iphone-duo-open: Google's message shown
+iphone-duo-open: no tracking question
+iphone-duo-open: play button: true
+iphone-duo-open: app: store age range: unknown (no answer in time)
+iphone-duo-open: page {"size":"951x579@3","safe":[0,0,0,0],"canvas":{"x":313,"y":0,"width":325,"height":579,"top":0,"right":638,"bottom":579,"left":313},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-duo-open: music title 87.873 s (made 87.873), join match 0.996
+iphone-duo-open: music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+iphone-duo-open: music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+iphone-duo-open: music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+iphone-duo-open: app: tracking question: not needed (3)
+iphone-duo-open: app: banner showing (Google's test ad), personalized: true
+iphone-duo-open: app: no touch for two minutes: the screen may lock as usual
+iphone-duo-open: last state: 
+iphone-duo-open: 2026-12-26 17:58:08.978 xcodebuild[16204:61549] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-duo-open: /Users/runner/work/CrystalInvasion/CrystalInvasion/ios/UITests/PlayTest.swift:29: error: -[CrystalInvasionUITests.PlayTest testPlay] : Failed to get matching snapshot: Timed out while evaluating UI query.
+iphone-duo-open: Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' failed (416.075 seconds).
+iphone-duo-open: Test Suite 'PlayTest' failed at 2026-12-26 18:05:02.812.
+iphone-duo-open: Test Suite 'CrystalInvasionUITests.xctest' failed at 2026-12-26 18:05:02.826.

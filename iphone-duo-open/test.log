@@ -1,0 +1,262 @@
+Command line invocation:
+    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun build/Build/Products/CrystalInvasion_iphonesimulator27.3-arm64.xctestrun -destination id=4A18DF08-E0A8-4425-858F-402E1542B793 -resultBundlePath /Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-duo-open/run.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-duo-open/run.xcresult
+
+2026-12-26 17:57:17.561 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 17:57:40.856969+0000 CrystalInvasionUITests-Runner[17086:63816] [Default] Running tests...
+    t =      nans Interface orientation changed to Landscape Left
+Test Suite 'All tests' started at 2026-12-26 17:58:06.684.
+Test Suite 'CrystalInvasionUITests.xctest' started at 2026-12-26 17:58:06.688.
+Test Suite 'PlayTest' started at 2026-12-26 17:58:06.689.
+Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' started.
+    t =     0.04s Start Test at 2026-12-26 17:58:06.729
+    t =     1.20s Set Up
+    t =     1.22s Open com.stephenseachord.crystalinvasion
+    t =     1.22s     Launch com.stephenseachord.crystalinvasion
+2026-12-26 17:58:08.978 xcodebuild[16204:61549] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-26 17:58:08.979 xcodebuild[16204:61549] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-26 17:58:09.072 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+objc[17086]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.91016.19.8l3Oz0/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1085a4310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.91016.19.8l3Oz0/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108654398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     7.18s         Setting up automation session
+    t =    16.13s         Wait for com.stephenseachord.crystalinvasion to idle
+    t =    23.05s Checking existence of `Alert (First Match)`
+    t =    24.35s Checking existence of `"Our app wants to stay free for you" StaticText`
+    t =    26.19s Checking existence of `"Consent" Button`
+    t =    31.64s Checking existence of `Alert (First Match)`
+    t =    32.26s Checking existence of `"Our app wants to stay free for you" StaticText`
+    t =    37.43s Ignoring failure to get hierarchy for remote element in process 18418 ((null))
+    t =    37.74s Tap "Continue" Button
+    t =    37.75s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    37.97s     Find the "Continue" Button
+    t =    39.74s     Check for interrupting elements affecting "Continue" Button
+    t =    40.46s         Wait for com.apple.springboard to idle
+    t =    40.73s     Synthesize event
+    t =    41.43s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    42.45s Checking existence of `Alert (First Match)`
+    t =    43.16s Checking existence of `"Our app wants to stay free for you" StaticText`
+    t =    47.48s Tap "Continue" Button
+    t =    47.48s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    47.49s     Find the "Continue" Button
+    t =    55.14s     Check for interrupting elements affecting "Continue" Button
+    t =    55.86s         Wait for com.apple.springboard to idle
+    t =    56.04s     Synthesize event
+    t =    56.46s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    58.49s Checking existence of `Alert (First Match)`
+    t =    59.25s Checking existence of `"Our app wants to stay free for you" StaticText`
+    t =    68.92s Tap "Continue" Button
+    t =    68.92s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    68.93s     Find the "Continue" Button
+    t =    76.46s     Check for interrupting elements affecting "Continue" Button
+    t =    79.82s         Wait for com.apple.springboard to idle
+    t =    79.98s     Synthesize event
+    t =    80.31s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    89.80s Waiting 5.0s for "Play" Button to exist
+    t =    90.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Play" Button`
+    t =    90.86s         Checking existence of `"Play" Button`
+    t =    91.19s Tap "Play" Button
+    t =    91.19s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    91.20s     Find the "Play" Button
+    t =    95.56s     Check for interrupting elements affecting "Play" Button
+    t =    95.78s         Wait for com.apple.springboard to idle
+    t =    95.99s     Synthesize event
+    t =    96.45s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    98.49s Press Target Application 'com.stephenseachord.crystalinvasion'[0.50, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.30, 0.86] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =    98.49s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =    98.51s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =    99.18s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =    99.25s         Wait for com.apple.springboard to idle
+    t =   100.50s     Found 1 interrupting element:
+    t =   100.50s         Find the "kTCCServiceUserTracking-alert" Alert
+    t =   100.75s "kTCCServiceUserTracking-alert" Alert from Application 'com.apple.springboard'
+    t =   100.75s     Invoking UI interruption monitors for "kTCCServiceUserTracking-alert" Alert from Application 'com.apple.springboard'
+    t =   100.75s         Find the "kTCCServiceUserTracking-alert" Alert
+    t =   101.01s         Checking existence of `Button (Elements matching predicate 'userTestingAttributes CONTAINS "cancel-button"')`
+    t =   101.20s         Get all elements bound by accessibility element for: Elements matching predicate 'userTestingAttributes CONTAINS "default-button"'
+    t =   101.65s         Checking existence of `"kTCCServiceUserTracking-allow-button" Button`
+    t =   101.85s Default interruption handler attempting to dismiss alert by tapping "kTCCServiceUserTracking-allow-button" Button.
+    t =   101.85s         Tap "kTCCServiceUserTracking-allow-button" Button
+    t =   101.87s             Wait for com.apple.springboard to idle
+    t =   101.89s             Find the "kTCCServiceUserTracking-allow-button" Button
+    t =   102.10s             Check for interrupting elements affecting "kTCCServiceUserTracking-allow-button" Button
+    t =   102.35s             Synthesize event
+    t =   103.07s             Wait for com.apple.springboard to idle
+    t =   103.40s         Waiting 1.0s for "kTCCServiceUserTracking-alert" Alert to not exist
+    t =   104.41s             Checking `Expect predicate `existsNoRetry == 0` for object "kTCCServiceUserTracking-alert" Alert`
+    t =   104.41s                 Checking existence of `"kTCCServiceUserTracking-alert" Alert`
+    t =   104.56s             Checking existence of `"kTCCServiceUserTracking-alert" Alert`
+    t =   104.69s         Verifying handling...
+    t =   105.79s             Wait for com.apple.springboard to idle
+    t =   106.00s Confirmed successful handling of interrupting element
+    t =   106.00s     Synthesize event
+    t =   107.20s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   108.16s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   108.57s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   108.75s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   109.00s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   109.76s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   109.78s Press Target Application 'com.stephenseachord.crystalinvasion'[0.30, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.30, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   109.78s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   109.82s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   110.22s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   110.97s         Wait for com.apple.springboard to idle
+    t =   111.11s     Synthesize event
+    t =   111.20s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   111.83s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   112.47s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   113.15s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   114.83s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   115.57s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   115.58s Press Target Application 'com.stephenseachord.crystalinvasion'[0.70, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.70, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   115.58s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   115.59s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   115.73s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   115.87s         Wait for com.apple.springboard to idle
+    t =   116.01s     Synthesize event
+    t =   116.02s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   116.06s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   116.14s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   116.28s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   116.70s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   117.45s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   117.46s Press Target Application 'com.stephenseachord.crystalinvasion'[0.50, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.50, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   117.46s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   117.48s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   117.87s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   118.78s         Wait for com.apple.springboard to idle
+    t =   118.98s     Synthesize event
+    t =   119.03s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   119.29s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   119.96s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   120.10s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   120.27s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   120.97s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   121.01s Press Target Application 'com.stephenseachord.crystalinvasion'[0.50, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.25, 0.86] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   121.01s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   121.05s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   121.63s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   123.04s         Wait for com.apple.springboard to idle
+    t =   123.20s     Synthesize event
+    t =   123.78s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   125.09s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   129.39s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   135.10s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   140.43s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   146.06s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   146.07s Press Target Application 'com.stephenseachord.crystalinvasion'[0.25, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.25, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   146.07s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   146.74s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   152.03s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   161.90s         Wait for com.apple.springboard to idle
+    t =   162.24s     Synthesize event
+    t =   162.44s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   168.28s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   171.08s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   172.02s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   175.30s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   176.77s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   176.79s Press Target Application 'com.stephenseachord.crystalinvasion'[0.80, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.80, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   176.79s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   176.85s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   177.87s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   179.40s         Wait for com.apple.springboard to idle
+    t =   179.81s     Synthesize event
+    t =   179.87s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   180.04s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   180.95s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   181.75s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   182.89s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   184.18s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   184.49s Press Target Application 'com.stephenseachord.crystalinvasion'[0.40, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.40, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   184.50s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   184.52s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   184.87s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   185.65s         Wait for com.apple.springboard to idle
+    t =   185.77s     Synthesize event
+    t =   185.87s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   186.16s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   186.54s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   186.80s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   187.30s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   188.35s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   188.36s Press Target Application 'com.stephenseachord.crystalinvasion'[0.40, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.65, 0.86] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   188.36s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   188.39s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   188.97s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   189.53s         Wait for com.apple.springboard to idle
+    t =   189.71s     Synthesize event
+    t =   189.78s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   190.44s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   191.08s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   191.35s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   191.78s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   192.53s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   192.54s Press Target Application 'com.stephenseachord.crystalinvasion'[0.65, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.65, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   192.54s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   192.55s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   194.55s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   195.26s         Wait for com.apple.springboard to idle
+    t =   195.56s     Synthesize event
+    t =   195.69s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   196.84s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   197.32s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   197.73s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   198.30s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   199.11s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   199.12s Press Target Application 'com.stephenseachord.crystalinvasion'[0.35, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.35, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   199.12s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   199.13s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   199.49s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   199.95s         Wait for com.apple.springboard to idle
+    t =   200.16s     Synthesize event
+    t =   200.19s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   200.31s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   200.50s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   200.64s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   201.01s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   201.89s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   201.90s Press Target Application 'com.stephenseachord.crystalinvasion'[0.55, 0.86] for 0.0 seconds, then drag to Target Application 'com.stephenseachord.crystalinvasion'[0.55, 0.64] with velocity of 750.00 pixels per second, and then hold for 0.0 seconds 
+    t =   201.90s     Wait for com.stephenseachord.crystalinvasion to idle
+    t =   201.94s     Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   202.74s     Check for interrupting elements affecting "Crystal Invasion" Application
+    t =   203.42s         Wait for com.apple.springboard to idle
+    t =   203.63s     Synthesize event
+    t =   204.08s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   204.35s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   208.86s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   244.23s         Find the Target Application 'com.stephenseachord.crystalinvasion'
+    t =   275.27s             Find the Target Application 'com.stephenseachord.crystalinvasion' (retry 1)
+    t =   306.31s             Find the Target Application 'com.stephenseachord.crystalinvasion' (retry 2)
+    t =   336.35s             Collecting debug information to assist test failure triage
+    t =   336.35s                 Requesting snapshot of accessibility hierarchy for app with pid 18060
+    t =   336.64s             Requesting snapshot of accessibility hierarchy for app with pid 18060
+    t =   337.38s             Requesting snapshot of accessibility hierarchy for app with pid 18060
+/Users/runner/work/CrystalInvasion/CrystalInvasion/ios/UITests/PlayTest.swift:29: error: -[CrystalInvasionUITests.PlayTest testPlay] : Failed to get matching snapshot: Timed out while evaluating UI query.
+    t =   415.05s Tear Down
+Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' failed (416.075 seconds).
+Test Suite 'PlayTest' failed at 2026-12-26 18:05:02.812.
+	 Executed 1 test, with 1 failure (0 unexpected) in 416.075 (416.123) seconds
+Test Suite 'CrystalInvasionUITests.xctest' failed at 2026-12-26 18:05:02.826.
+	 Executed 1 test, with 1 failure (0 unexpected) in 416.075 (416.138) seconds
+Test Suite 'All tests' failed at 2026-12-26 18:05:02.827.
+	 Executed 1 test, with 1 failure (0 unexpected) in 416.075 (416.143) seconds
+2026-12-26 18:05:05.772 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:05.778 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:05.826 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:06.168 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:06.168 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:06.182 xcodebuild[16204:61549] [MT] IDESchemeActionDeviceRecord: versionAndBuild = 27.2 (24B91016s), error = invalidDigitCount(91016).
+2026-12-26 18:05:51.480 xcodebuild[16204:61549] [MT] IDETestOperationsObserverDebug: 516.496 elapsed -- Testing started completed.
+2026-12-26 18:05:51.480 xcodebuild[16204:61549] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 18:05:51.480 xcodebuild[16204:61549] [MT] IDETestOperationsObserverDebug: 516.497 sec, +516.497 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-duo-open/run.xcresult
+
+Failing tests:
+	PlayTest.testPlay()
+
+** TEST EXECUTE FAILED **
+
+Testing started

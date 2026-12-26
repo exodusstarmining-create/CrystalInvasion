@@ -1,0 +1,13 @@
+{
+  "udid": "4A18DF08-E0A8-4425-858F-402E1542B793",
+  "hingeAngle": 180.0,
+  "activeScreen": "inner",
+  "displayId": 3,
+  "displayUUID": "CB26BDB6-940F-430D-8E38-5E52A3723CAC",
+  "rotation": "rot90",
+  "orientation": "landscape",
+  "sizePoints": [
+    951.0,
+    669.0
+  ]
+}

@@ -1,0 +1,12 @@
+app: store age range: unknown (no answer in time)
+page {"size":"951x579@3","safe":[0,0,0,0],"canvas":{"x":313,"y":0,"width":325,"height":579,"top":0,"right":638,"bottom":579,"left":313},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":52,"sound":"running","music":"title loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":52,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"title","on":"ovMenu","level":1,"score":0,"lives":3,"shots":0,"fps":58,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+music title 87.873 s (made 87.873), join match 0.996
+music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+app: tracking question: not needed (3)
+app: banner showing (Google's test ad), personalized: true
+app: no touch for two minutes: the screen may lock as usual

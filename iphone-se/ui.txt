@@ -1,0 +1,9 @@
+Google's message shown
+no tracking question
+play button: true
+bottom-edge swipes: stayed in the game 3 of 3
+home button leaves the game: false
+paused on return: true
+asked again after a restart: false
+saved game offered: false
+DONE

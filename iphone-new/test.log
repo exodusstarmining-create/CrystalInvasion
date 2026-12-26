@@ -1,0 +1,79 @@
+Command line invocation:
+    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun build/Build/Products/CrystalInvasion_iphonesimulator27.3-arm64.xctestrun -destination id=8611EC0D-1AB7-4F9F-89D3-C41DC0D623AA -resultBundlePath /Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-new/run.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-new/run.xcresult
+
+2026-12-26 17:46:44.298629+0000 CrystalInvasionUITests-Runner[10531:41537] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-26 17:47:10.104.
+Test Suite 'CrystalInvasionUITests.xctest' started at 2026-12-26 17:47:10.111.
+Test Suite 'PlayTest' started at 2026-12-26 17:47:10.111.
+Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' started.
+    t =     0.03s Start Test at 2026-12-26 17:47:10.139
+objc[10531]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.ndhFQv/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105b88310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.ndhFQv/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105b1c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.07s Set Up
+    t =     1.09s Open com.stephenseachord.crystalinvasion
+    t =     1.09s     Launch com.stephenseachord.crystalinvasion
+2026-12-26 17:47:12.544 xcodebuild[9108:36531] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-26 17:47:12.544 xcodebuild[9108:36531] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     6.22s         Setting up automation session
+    t =    14.53s         Wait for com.stephenseachord.crystalinvasion to idle
+    t =    20.93s Checking existence of `Alert (First Match)`
+    t =    22.05s Checking existence of `"Our app wants to stay free for you" StaticText`
+    t =    25.68s Checking existence of `"Consent" Button`
+    t =    27.93s Checking existence of `Alert (First Match)`
+    t =    28.20s Find the Alert (First Match)
+    t =    28.29s Get all elements bound by index for: Descendants matching type Button
+    t =    28.40s Find the Button (Element at index 0)
+    t =    28.55s Find the Button (Element at index 1)
+    t =    28.64s Find the Button (Element at index 2)
+    t =    28.73s Find the Button (Element at index 3)
+    t =    29.51s Checking existence of `"Allow" Button`
+    t =    29.59s Tap "Allow" Button
+    t =    29.59s     Wait for com.apple.springboard to idle
+    t =    29.59s     Find the "Allow" Button
+    t =    29.67s Requesting snapshot of accessibility hierarchy for app with pid 8356
+/Users/runner/work/CrystalInvasion/CrystalInvasion/ios/UITests/PlayTest.swift:51: error: -[CrystalInvasionUITests.PlayTest testPlay] : Failed to tap "Allow" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x1072144b0>.
+Sparse tree of matches:
+→App element pid: 8356
+  ↳Window
+    ↳Other
+      ↳Alert
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳ScrollView
+                ↳Other
+                  ↳Other
+                    ↳Button, identifier: 'kTCCServiceUserTracking-allow-button', label: 'Allow'
+                      ↳Button, identifier: 'kTCCServiceUserTracking-allow-button', label: 'Allow'
+Possibly caused by runtime issues:
+Automation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 3;
+    "XC_kAXXCAttributeElementBaseType" = "_UIAlertControllerPhoneTVMacView";
+    "XC_kAXXCAttributeElementType" = "_UIAlertControllerPhoneTVMacView";
+    "XC_kAXXCAttributeTraits" = 72057602627862528;
+}
+See test report attachments for more detail.
+    t =    31.19s Tear Down
+Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' failed (32.838 seconds).
+Test Suite 'PlayTest' failed at 2026-12-26 17:47:42.980.
+	 Executed 1 test, with 1 failure (0 unexpected) in 32.838 (32.869) seconds
+Test Suite 'CrystalInvasionUITests.xctest' failed at 2026-12-26 17:47:42.991.
+	 Executed 1 test, with 1 failure (0 unexpected) in 32.838 (32.880) seconds
+Test Suite 'All tests' failed at 2026-12-26 17:47:42.996.
+	 Executed 1 test, with 1 failure (0 unexpected) in 32.838 (32.892) seconds
+2026-12-26 17:48:33.832 xcodebuild[9108:36531] [MT] IDETestOperationsObserverDebug: 135.767 elapsed -- Testing started completed.
+2026-12-26 17:48:33.833 xcodebuild[9108:36531] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 17:48:33.833 xcodebuild[9108:36531] [MT] IDETestOperationsObserverDebug: 135.767 sec, +135.767 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/CrystalInvasion/CrystalInvasion/ios-results/iphone-new/run.xcresult
+
+Failing tests:
+	PlayTest.testPlay()
+
+** TEST EXECUTE FAILED **
+
+Testing started

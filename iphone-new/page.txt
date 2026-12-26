@@ -1,0 +1,4 @@
+app: store age range: unknown (no answer in time)
+page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":50,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
