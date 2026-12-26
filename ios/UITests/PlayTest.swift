@@ -53,7 +53,9 @@ final class PlayTest: XCTestCase {
             } else if message.exists {
                 note("Google's message shown")
                 let go = app.webViews.buttons["Continue"].firstMatch
-                if go.waitForExistence(timeout: 3) && go.isHittable { go.tap() }      // it may be on its way out already
+                if let at = try? go.snapshot().frame, !at.isEmpty {      // it may be on its way out already, so no go.tap()
+                    app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: at.midX, dy: at.midY)).tap()
+                }
                 sleep(2)
             } else if consent.exists {
                 shot("02b-consent"); note("consent message shown"); consent.tap()

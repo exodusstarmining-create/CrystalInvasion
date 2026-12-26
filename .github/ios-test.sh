@@ -38,7 +38,7 @@ play() {   # name, simulator
 # the menu must come up again and offer Continue, and Continue must bring the game back.
 restart() {   # name, simulator
   local D="$OUT/$1" APP=com.stephenseachord.crystalinvasion n
-  until_line() { for n in $(seq 1 120); do grep -q "$2" "$1" 2> /dev/null && return 0; sleep 1; done; return 1; }
+  until_line() { local i; for i in $(seq 1 120); do grep -q "$2" "$1" 2> /dev/null && return 0; sleep 1; done; return 1; }
   xcrun simctl terminate "$2" $APP > /dev/null 2>&1
   for n in 1 2; do
     SIMCTL_CHILD_CI_TEST=1 SIMCTL_CHILD_CI_PLAIN=2 SIMCTL_CHILD_CI_LOG="$D/restart-$n.txt" xcrun simctl launch "$2" $APP > /dev/null
