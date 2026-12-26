@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UDID</key>
+	<string>94469864-2784-435A-B686-A90C7264FCCE</string>
+	<key>deviceType</key>
+	<string>com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation</string>
+	<key>isDeleted</key>
+	<false/>
+	<key>isEphemeral</key>
+	<false/>
+	<key>lastUsedAt</key>
+	<date>2026-12-26T19:56:34Z</date>
+	<key>launchdJobCoalitionID</key>
+	<integer>1002</integer>
+	<key>launchdJobHostBootSessionUUID</key>
+	<string>90DDDF4C-4391-4C20-AB09-E144E52CB8B1</string>
+	<key>name</key>
+	<string>ci-iphone-se</string>
+	<key>runtime</key>
+	<string>com.apple.CoreSimulator.SimRuntime.iOS-27-2</string>
+	<key>runtimePolicy</key>
+	<string>System</string>
+	<key>state</key>
+	<integer>3</integer>
+</dict>
+</plist>

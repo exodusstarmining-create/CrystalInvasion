@@ -1,0 +1,25 @@
+phones: iphone-se:com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-new:com.apple.CoreSimulator.SimDeviceType.iPhone-17:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-duo:com.apple.CoreSimulator.SimDeviceType.iPhone-Duo:com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4 
+iphone-se: test ended (142)
+iphone-se: Google's message shown
+iphone-se: Google's message shown
+iphone-se: no tracking question
+iphone-se: no button: Play
+iphone-se: play button: false
+iphone-se: page {"size":"375x611@2","safe":[0,0,0,0],"canvas":{"x":16,"y":0,"width":343,"height":611,"top":0,"right":359,"bottom":611,"left":16},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-se: app: store age range: unknown (no answer in time)
+iphone-se: app: tracking question: not needed (3)
+iphone-se: music title 87.873 s (made 87.873), join match 0.996
+iphone-se: music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+iphone-se: app: banner showing (Google's test ad), personalized: true
+iphone-se: music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+iphone-se: music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+iphone-se: app: new best on medium: 9901000
+iphone-se: app: no touch for two minutes: the screen may lock as usual
+iphone-se: last state: state {"state":"play","on":"","level":1,"score":7901000,"lives":0,"shots":4,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":true}}
+iphone-se: 2026-12-26 20:02:20.491 xcodebuild[3962:17856] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-se: /Users/runner/work/CrystalInvasion/CrystalInvasion/ios/UITests/PlayTest.swift:29: error: -[CrystalInvasionUITests.PlayTest testPlay] : Failed to get matching snapshot: Timed out while evaluating UI query.
+iphone-se: Test Case '-[CrystalInvasionUITests.PlayTest testPlay]' failed (345.308 seconds).
+iphone-se: Test Suite 'PlayTest' failed at 2026-12-26 20:08:02.904.
+iphone-se: Test Suite 'CrystalInvasionUITests.xctest' failed at 2026-12-26 20:08:02.928.
+iphone-se: opening 1: menu after 8624 ms, 200 frames in 4161 ms, Continue offered: true | state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":60,"sound":"running","music":"game1","a
+iphone-se: opening 2: menu after 6563 ms, 213 frames in 4210 ms, Continue offered: true | state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":61,"sound":"running","music":"game1","a

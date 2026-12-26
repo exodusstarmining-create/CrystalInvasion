@@ -1,0 +1,723 @@
+2026-12-26 19:56:44+0000 logd[2926]: libtrace_kic=0
+2026-12-26 19:56:44+0000 logd[2926]: _read_kernel_uuid calling _logd_uuiddb_harvest_kernel for D36225BA-FD41-3361-A406-B77B0E260801
+2026-12-26 19:56:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 83748 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:56:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 83748 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:56:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 83748 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:56:44+0000 logd[2926]: Failed to create prefscachedir Read-only file system
+2026-12-26 19:56:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 76124 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:56:44+0000 logd[2926]: Failed to get persona for 2923, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:44+0000 logd[2926]: Failed to get persona for 2961, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:44+0000 logd[2926]: Failed to get persona for 2930, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:44+0000 logd[2926]: Failed to get persona for 2953, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:44+0000 logd[2926]: starting realtime listener
+2026-12-26 19:56:44+0000 logd[2926]: realtime listener: started
+2026-12-26 19:56:46+0000 logd[2926]: Failed to get persona for 2951, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:47+0000 logd[2926]: Failed to get persona for 2942, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:47+0000 logd[2926]: Failed to get persona for 2972, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:47+0000 logd[2926]: Failed to get persona for 2959, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:47+0000 logd[2926]: Failed to get persona for 2946, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:48+0000 logd[2926]: Failed to get persona for 2941, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:48+0000 logd[2926]: Failed to get persona for 2928, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:49+0000 logd[2926]: Failed to get persona for 3020, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:49+0000 logd[2926]: Failed to get persona for 3022, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:49+0000 logd[2926]: Failed to get persona for 3023, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:51+0000 logd[2926]: Failed to get persona for 3025, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:52+0000 logd[2926]: Failed to get persona for 2939, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:54+0000 logd[2926]: Failed to get persona for 3028, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:58+0000 logd[2926]: Failed to get persona for 2924, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:58+0000 logd[2926]: Failed to get persona for 3034, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:56:59+0000 logd[2926]: Failed to get persona for 3030, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:00+0000 logd[2926]: Failed to get persona for 3036, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:01+0000 logd[2926]: Failed to get persona for 3045, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:01+0000 logd[2926]: Failed to get persona for 3046, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:02+0000 logd[2926]: Failed to get persona for 2952, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:02+0000 logd[2926]: Failed to get persona for 3047, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:03+0000 logd[2926]: Failed to get persona for 3049, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:04+0000 logd[2926]: Failed to get persona for 2955, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:04+0000 logd[2926]: Failed to get persona for 3050, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:06+0000 logd[2926]: Failed to get persona for 3037, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:10+0000 logd[2926]: Failed to get persona for 2949, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:12+0000 logd[2926]: Failed to get persona for 3019, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:13+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:14+0000 logd[2926]: Failed to get persona for 3031, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:14+0000 logd[2926]: Failed to get persona for 2936, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:15+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:15+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:15+0000 logd[2926]: Failed to get persona for 3035, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:15+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:16+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:16+0000 logd[2926]: Failed to get persona for 3024, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:16+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:17+0000 logd[2926]: Failed to get persona for 2931, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:18+0000 logd[2926]: Failed to get persona for 3056, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:18+0000 logd[2926]: Failed to get persona for 3033, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:18+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:18+0000 logd[2926]: Failed to get persona for 2937, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:20+0000 logd[2926]: Failed to get persona for 3065, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:21+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:21+0000 logd[2926]: Failed to get persona for 3059, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:24+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:25+0000 logd[2926]: Failed to get persona for 3077, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:25+0000 logd[2926]: Failed to get persona for 3081, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:25+0000 logd[2926]: Failed to get persona for 3085, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:27+0000 logd[2926]: Failed to get persona for 2932, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:28+0000 logd[2926]: Failed to get persona for 3093, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:28+0000 logd[2926]: Failed to get persona for 2933, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:30+0000 logd[2926]: Failed to get persona for 3038, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:30+0000 logd[2926]: Failed to get persona for 3111, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:31+0000 logd[2926]: Failed to get persona for 2948, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:31+0000 logd[2926]: Failed to get persona for 3066, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:32+0000 logd[2926]: Failed to get persona for 3119, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:37+0000 logd[2926]: Failed to get persona for 3095, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:38+0000 logd[2926]: Failed to get persona for 3140, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:39+0000 logd[2926]: Failed to get persona for 3054, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:39+0000 logd[2926]: Failed to get persona for 3143, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:40+0000 logd[2926]: Failed to get persona for 2944, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:43+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:43+0000 logd[2926]: Failed to get persona for 2960, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:43+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:44+0000 logd[2926]: Failed to get persona for 3117, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:44+0000 logd[2926]: Failed to get persona for 3114, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:45+0000 logd[2926]: Failed to get persona for 3129, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:45+0000 logd[2926]: Failed to get persona for 3137, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:45+0000 logd[2926]: Failed to get persona for 3130, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:46+0000 logd[2926]: Failed to get persona for 3139, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:47+0000 logd[2926]: Failed to get persona for 3116, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:47+0000 logd[2926]: Failed to get persona for 3163, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:47+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:48+0000 logd[2926]: Failed to get persona for 2934, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:48+0000 logd[2926]: Failed to get persona for 3144, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:49+0000 logd[2926]: Failed to get persona for 3131, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:49+0000 logd[2926]: Failed to get persona for 3160, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:49+0000 logd[2926]: Failed to get persona for 3128, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:49+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:57:49+0000 logd[2926]: Failed to get persona for 3198, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:50+0000 logd[2926]: Failed to get persona for 3161, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:51+0000 logd[2926]: Failed to get persona for 3178, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:51+0000 logd[2926]: Failed to get persona for 3115, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:52+0000 logd[2926]: Failed to get persona for 3162, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:53+0000 logd[2926]: Failed to get persona for 2929, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:54+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0008 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:54+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0008 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:54+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: Failed to get persona for 3158, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:55+0000 logd[2926]: Failed to get persona for 3053, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:55+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:56+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:56+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:58+0000 logd[2926]: Failed to get persona for 3197, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:58+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:58+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:57:58+0000 logd[2926]: Failed to get persona for 3127, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:57:58+0000 logd[2926]: Failed to get persona for 3073, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:00+0000 logd[2926]: Failed to get persona for 2954, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:02+0000 logd[2926]: Failed to get persona for 3132, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:02+0000 logd[2926]: Failed to get persona for 3259, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:03+0000 logd[2926]: Failed to get persona for 3225, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:03+0000 logd[2926]: Failed to get persona for 3232, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:04+0000 logd[2926]: Failed to get persona for 3229, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:07+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0008 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:07+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0008 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:07+0000 logd[2926]: Failed to get persona for 3258, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:07+0000 logd[2926]: Failed to get persona for 3249, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:08+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:12+0000 logd[2926]: Failed to get persona for 3304, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:12+0000 logd[2926]: Failed to get persona for 3057, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:12+0000 logd[2926]: Failed to get persona for 3300, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:14+0000 logd[2926]: Failed to get persona for 3314, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:15+0000 logd[2926]: Failed to get persona for 2927, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:16+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:16+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:17+0000 logd[2926]: Failed to get persona for 3264, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:20+0000 logd[2926]: Failed to get persona for 3289, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:21+0000 logd[2926]: Failed to get persona for 3087, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:23+0000 logd[2926]: Failed to get persona for 3333, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:27+0000 logd[2926]: Failed to get persona for 3248, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:28+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:29+0000 logd[2926]: Failed to get persona for 3058, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:30+0000 logd[2926]: Failed to get persona for 3349, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:30+0000 logd[2926]: Failed to get persona for 3362, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:30+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:30+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:31+0000 logd[2926]: Failed to get persona for 2935, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:32+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:32+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:32+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:33+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:34+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:34+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:58:37+0000 logd[2926]: Failed to get persona for 3373, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:37+0000 logd[2926]: Failed to get persona for 3374, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:37+0000 logd[2926]: Failed to get persona for 3375, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:38+0000 logd[2926]: Failed to get persona for 3379, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:39+0000 logd[2926]: Failed to get persona for 3308, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:42+0000 logd[2926]: Failed to get persona for 3393, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:44+0000 logd[2926]: Failed to get persona for 3400, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:45+0000 logd[2926]: Failed to get persona for 3401, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:45+0000 logd[2926]: Failed to get persona for 3402, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:47+0000 logd[2926]: Failed to get persona for 3027, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:47+0000 logd[2926]: Failed to get persona for 3405, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:47+0000 logd[2926]: Failed to get persona for 3413, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:48+0000 logd[2926]: Failed to get persona for 3416, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:48+0000 logd[2926]: Failed to get persona for 3422, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:49+0000 logd[2926]: Failed to get persona for 3195, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:49+0000 logd[2926]: Failed to get persona for 3426, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:51+0000 logd[2926]: Failed to get persona for 3348, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:52+0000 logd[2926]: Failed to get persona for 3435, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:55+0000 logd[2926]: Failed to get persona for 3326, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:56+0000 logd[2926]: Failed to get persona for 3446, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:57+0000 logd[2926]: Failed to get persona for 3346, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:59+0000 logd[2926]: Failed to get persona for 2947, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:59+0000 logd[2926]: Failed to get persona for 3397, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:58:59+0000 logd[2926]: Failed to get persona for 3338, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:00+0000 logd[2926]: Failed to get persona for 3451, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:E85761D6-AA0E-3246-A97C-DF8A2755EF7F pid:3258]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:E85761D6-AA0E-3246-A97C-DF8A2755EF7F pid:3258]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:E85761D6-AA0E-3246-A97C-DF8A2755EF7F pid:3258]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:E85761D6-AA0E-3246-A97C-DF8A2755EF7F pid:3258]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:E85761D6-AA0E-3246-A97C-DF8A2755EF7F pid:3258]
+2026-12-26 19:59:01+0000 logd[2926]: Failed to get persona for 3325, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:01+0000 logd[2926]: Failed to get persona for 3456, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:01+0000 logd[2926]: Failed to get persona for 3459, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:917A882B-0B6D-3F1F-A543-4AEDDBCE1453 pid:3161]
+2026-12-26 19:59:01+0000 logd[2926]: Failed to get persona for 3103, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:04+0000 logd[2926]: Failed to get persona for 3364, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:05+0000 logd[2926]: Failed to get persona for 3468, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:07+0000 logd[2926]: Failed to get persona for 3483, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:09+0000 logd[2926]: Failed to get persona for 3421, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:09+0000 logd[2926]: Failed to get persona for 3367, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:09+0000 logd[2926]: Failed to get persona for 2938, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:11+0000 logd[2926]: Failed to get persona for 3287, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:11+0000 logd[2926]: Failed to get persona for 3329, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:13+0000 logd[2926]: Failed to get persona for 3457, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:13+0000 logd[2926]: Failed to get persona for 3048, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:15+0000 logd[2926]: Failed to get persona for 3328, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:17+0000 logd[2926]: Failed to get persona for 3345, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:17+0000 logd[2926]: Failed to get persona for 3327, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:20+0000 logd[2926]: Failed to get persona for 3505, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:20+0000 logd[2926]: Failed to get persona for 3474, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:21+0000 logd[2926]: Failed to get persona for 3159, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:22+0000 logd[2926]: Failed to get persona for 2962, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:22+0000 logd[2926]: Failed to get persona for 3499, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:23+0000 logd[2926]: Failed to get persona for 3520, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 19:59:24+0000 logd[2926]: Failed to get persona for 3565, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:25+0000 logd[2926]: Failed to get persona for 3545, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:25+0000 logd[2926]: Failed to get persona for 3530, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:26+0000 logd[2926]: Failed to get persona for 3561, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:28+0000 logd[2926]: Failed to get persona for 3469, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:28+0000 logd[2926]: Failed to get persona for 3118, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:29+0000 logd[2926]: Failed to get persona for 3563, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:30+0000 logd[2926]: Failed to get persona for 3138, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:31+0000 logd[2926]: Failed to get persona for 3145, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:42+0000 logd[2926]: Failed to get persona for 3631, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:42+0000 logd[2926]: Failed to get persona for 3584, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:42+0000 logd[2926]: Failed to get persona for 3630, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:43+0000 logd[2926]: Failed to get persona for 2957, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:44+0000 logd[2926]: Failed to get persona for 3164, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:46+0000 logd[2926]: Failed to get persona for 2956, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:48+0000 logd[2926]: Failed to get persona for 3596, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:49+0000 logd[2926]: Failed to get persona for 3629, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:52+0000 logd[2926]: Failed to get persona for 3173, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:55+0000 logd[2926]: Failed to get persona for 3671, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:57+0000 logd[2926]: Failed to get persona for 3285, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:57+0000 logd[2926]: Failed to get persona for 3683, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:58+0000 logd[2926]: Failed to get persona for 3684, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 19:59:59+0000 logd[2926]: Failed to get persona for 3694, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:00+0000 logd[2926]: Failed to get persona for 3692, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:00+0000 logd[2926]: Failed to get persona for 3544, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:03+0000 logd[2926]: Failed to get persona for 3334, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:05+0000 logd[2926]: Failed to get persona for 3350, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:09+0000 logd[2926]: Failed to get persona for 3655, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:09+0000 logd[2926]: Failed to get persona for 3666, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:10+0000 logd[2926]: Failed to get persona for 3678, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:11+0000 logd[2926]: Failed to get persona for 3616, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:22+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:22+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:24+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:24+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:27+0000 logd[2926]: Failed to get persona for 4013, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:29+0000 logd[2926]: Failed to get persona for 4040, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:29+0000 logd[2926]: Failed to get persona for 4002, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:29+0000 logd[2926]: Failed to get persona for 4082, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:30+0000 logd[2926]: Failed to get persona for 4045, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:31+0000 logd[2926]: Failed to get persona for 4323, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:32+0000 logd[2926]: Failed to get persona for 4030, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:33+0000 logd[2926]: Failed to get persona for 4018, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:33+0000 logd[2926]: Failed to get persona for 4031, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:34+0000 logd[2926]: Failed to get persona for 4320, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:38+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:39+0000 logd[2926]: Failed to get persona for 3933, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:39+0000 logd[2926]: Failed to get persona for 4341, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:39+0000 logd[2926]: Failed to get persona for 4041, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:40+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:41+0000 logd[2926]: Failed to get persona for 4321, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:43+0000 logd[2926]: Failed to get persona for 4020, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:44+0000 logd[2926]: Failed to get persona for 4345, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:44+0000 logd[2926]: Failed to get persona for 4352, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:44+0000 logd[2926]: Failed to get persona for 4349, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:46+0000 logd[2926]: Failed to get persona for 4359, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:46+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:49+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:49+0000 logd[2926]: Failed to get persona for 3752, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:49+0000 logd[2926]: Failed to get persona for 4350, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:50+0000 logd[2926]: Failed to get persona for 4367, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:51+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:51+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:51+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:53+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:54+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:54+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:55+0000 logd[2926]: Failed to get persona for 4386, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:56+0000 logd[2926]: Failed to get persona for 4390, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:57+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:57+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:57+0000 logd[2926]: Failed to get persona for 4399, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:57+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: Failed to get persona for 4409, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:58+0000 logd[2926]: Failed to get persona for 4416, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:00:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:59+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:00:59+0000 logd[2926]: Failed to get persona for 4379, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:00+0000 logd[2926]: Failed to get persona for 4431, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:01+0000 logd[2926]: Failed to get persona for 4438, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:01+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:04+0000 logd[2926]: Failed to get persona for 4419, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:04+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:04+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:04+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:05+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:06+0000 logd[2926]: Failed to get persona for 4436, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:06+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:06+0000 logd[2926]: Failed to get persona for 4449, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:08+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: Failed to get persona for 4473, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:11+0000 logd[2926]: Failed to get persona for 4465, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:12+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:12+0000 logd[2926]: Failed to get persona for 4476, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:14+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:15+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:16+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:17+0000 logd[2926]: Failed to get persona for 4506, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:18+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:18+0000 logd[2926]: Failed to get persona for 4484, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:19+0000 logd[2926]: Failed to get persona for 4498, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:20+0000 logd[2926]: Failed to get persona for 4519, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:21+0000 logd[2926]: Failed to get persona for 4502, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:23+0000 logd[2926]: Failed to get persona for 4527, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:26+0000 logd[2926]: Failed to get persona for 4529, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:26+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:27+0000 logd[2926]: Failed to get persona for 4526, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:27+0000 logd[2926]: Failed to get persona for 4533, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:29+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:30+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:35+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:35+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:35+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:35+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:35+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:36+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:39+0000 logd[2926]: Failed to get persona for 5218, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:39+0000 logd[2926]: Failed to get persona for 5068, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:39+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:39+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:41+0000 logd[2926]: Failed to get persona for 4635, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:41+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:50+0000 logd[2926]: Failed to get persona for 5585, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:51+0000 logd[2926]: Failed to get persona for 5662, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:54+0000 logd[2926]: Failed to get persona for 5665, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:54+0000 logd[2926]: Failed to get persona for 5669, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:54+0000 logd[2926]: Failed to get persona for 5668, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:54+0000 logd[2926]: Failed to get persona for 5667, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:54+0000 logd[2926]: Failed to get persona for 5666, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: Failed to get persona for 5684, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:58+0000 logd[2926]: Failed to get persona for 5679, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:01:58+0000 logd[2926]: Failed to get persona for 5796, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:01:58+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:01+0000 logd[2926]: Failed to get persona for 5799, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:03+0000 logd[2926]: Failed to get persona for 5801, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:05+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:06+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:13+0000 logd[2926]: Failed to get persona for 6258, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:13+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:23+0000 logd[2926]: Failed to get persona for 6402, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:23+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:24+0000 logd[2926]: Failed to get persona for 6406, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:25+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:31+0000 logd[2926]: Failed to get persona for 6405, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:31+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:34+0000 logd[2926]: Failed to get persona for 7007, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:35+0000 logd[2926]: Failed to get persona for 7009, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:35+0000 logd[2926]: Failed to get persona for 7008, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:35+0000 logd[2926]: Failed to get persona for 7010, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:36+0000 logd[2926]: Failed to get persona for 7004, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:37+0000 logd[2926]: Failed to get persona for 7006, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:37+0000 logd[2926]: Failed to get persona for 7017, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:41+0000 logd[2926]: Failed to get persona for 7049, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:41+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:42+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:45+0000 logd[2926]: Failed to get persona for 7141, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:46+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:46+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:55+0000 logd[2926]: Failed to get persona for 7338, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:55+0000 logd[2926]: Failed to get persona for 7521, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:55+0000 logd[2926]: Failed to get persona for 7523, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:56+0000 logd[2926]: Failed to get persona for 7524, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:02:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:02:56+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:07+0000 logd[2926]: Failed to get persona for 7671, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:07+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:09+0000 logd[2926]: Failed to get persona for 7743, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:10+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:13+0000 logd[2926]: Failed to get persona for 7762, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:14+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:14+0000 logd[2926]: Failed to get persona for 7765, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:14+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:14+0000 logd[2926]: Failed to get persona for 7757, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:14+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:18+0000 logd[2926]: Failed to get persona for 7786, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:18+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:22+0000 logd[2926]: Failed to get persona for 7813, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:23+0000 logd[2926]: Failed to get persona for 7798, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:25+0000 logd[2926]: Failed to get persona for 7817, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:27+0000 logd[2926]: Failed to get persona for 7818, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:29+0000 logd[2926]: Failed to get persona for 7821, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:31+0000 logd[2926]: Failed to get persona for 7771, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:33+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:34+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:37+0000 logd[2926]: Failed to get persona for 7830, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:38+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:40+0000 logd[2926]: Failed to get persona for 7832, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:41+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:41+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:42+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:45+0000 logd[2926]: Failed to get persona for 7839, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:46+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:48+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:48+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:03:50+0000 logd[2926]: Failed to get persona for 7844, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:03:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:00+0000 logd[2926]: Failed to get persona for 8090, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:00+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:10+0000 logd[2926]: Failed to get persona for 8278, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:10+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:21+0000 logd[2926]: Failed to get persona for 8876, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:21+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:32+0000 logd[2926]: Failed to get persona for 9118, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:42+0000 logd[2926]: Failed to get persona for 9352, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:42+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:53+0000 logd[2926]: Failed to get persona for 9802, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:53+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:04:59+0000 logd[2926]: Failed to get persona for 9818, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:04:59+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:04+0000 logd[2926]: Failed to get persona for 9830, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:04+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:13+0000 logd[2926]: Failed to get persona for 10033, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:13+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:24+0000 logd[2926]: Failed to get persona for 10323, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:24+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:34+0000 logd[2926]: Failed to get persona for 10702, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:34+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:44+0000 logd[2926]: Failed to get persona for 11051, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:44+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:05:55+0000 logd[2926]: Failed to get persona for 11594, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:05:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:06:05+0000 logd[2926]: Failed to get persona for 11684, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:06:05+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:06:27+0000 logd[2926]: Failed to get persona for 12271, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:06:27+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:06:28+0000 logd[2926]: Failed to get persona for 12425, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:06:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:00+0000 logd[2926]: Failed to get persona for 15591, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:00+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:01+0000 logd[2926]: Failed to get persona for 12821, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:01+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:03+0000 logd[2926]: Failed to get persona for 15907, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:03+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:13+0000 logd[2926]: Failed to get persona for 16598, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:13+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:24+0000 logd[2926]: Failed to get persona for 17157, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:24+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:28+0000 logd[2926]: Failed to get persona for 17159, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:28+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:32+0000 logd[2926]: Failed to get persona for 17661, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:32+0000 logd[2926]: Failed to get persona for 17662, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:32+0000 logd[2926]: Failed to get persona for 17663, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:32+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:34+0000 logd[2926]: Failed to get persona for 17679, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:34+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:40+0000 logd[2926]: Failed to get persona for 17895, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:40+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:41+0000 logd[2926]: Failed to get persona for 17900, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:42+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:42+0000 logd[2926]: Failed to get persona for 7685, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:43+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:44+0000 logd[2926]: Failed to get persona for 17903, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:45+0000 logd[2926]: Failed to get persona for 17904, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:45+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:47+0000 logd[2926]: Failed to get persona for 17911, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:47+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:49+0000 logd[2926]: Failed to get persona for 17908, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:49+0000 logd[2926]: Failed to get persona for 17914, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:49+0000 logd[2926]: Failed to get persona for 17910, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:50+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:51+0000 logd[2926]: Failed to get persona for 17925, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:08:54+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:08:55+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:09:00+0000 logd[2926]: Failed to get persona for 17928, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:09:01+0000 logd[2926]: #DECODE failed to resolve UUID: [pc:0x2545fac9c ns:0x02 type:0x01 flags:0x0219 main:3E14779F-7AB6-3BAD-9CB1-7BC956160514 pid:3229]
+2026-12-26 20:09:01+0000 logd[2926]: assertion failed: 26A434 24B8117: logd + 48044 [5CC2141F-B0A4-3D7F-A728-3F295B660A9F]: 0x2
+2026-12-26 20:09:03+0000 logd[2926]: Failed to get persona for 17929, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:09:04+0000 logd[2926]: Failed to get persona for 17933, 1 Operation not permitted, falling back to metadata page -1
+2026-12-26 20:09:04+0000 logd[2926]: Failed to get persona for 17930, 1 Operation not permitted, falling back to metadata page -1

@@ -1,0 +1,14 @@
+app: Game Center: not available (The requested operation could not be completed because local player has not been authenticated.)
+page {"size":"375x611@2","safe":[0,0,0,0],"canvas":{"x":16,"y":0,"width":343,"height":611,"top":0,"right":359,"bottom":611,"left":16},"version":"Version 0.27","app":10,"saved":true,"scores":{"medium":{"score":9901000,"level":1},"biggest":63}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+menu after 6563 ms, 213 frames in 4210 ms, Continue offered: true
+state {"state":"title","on":"ovMenu","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: store age range: unknown (no answer in time)
+app: banner showing (Google's test ad), personalized: true
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":108,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":62,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":62,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":61,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":901000,"lives":3,"shots":0,"fps":61,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"paused","on":"ovPause","level":1,"score":901000,"lives":3,"shots":0,"fps":54,"sound":"suspended","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}

@@ -1,0 +1,4 @@
+Dec 26 19:53:53 sat12-dp148-5effec57-9e76-4b4c-9df2-9a39f293bec0-CEC29B5C7043 bootlog[0]: BOOT_TIME 1798314833 0
+Dec 26 19:56:38 sat12-dp148-5effec57-9e76-4b4c-9df2-9a39f293bec0-CEC29B5C7043 syslogd[2943]: Configuration Notice:
+	ASL Module "com.apple.contacts.ContactsAutocomplete" claims selected messages.
+	Those messages may not appear in standard system log files or in the ASL database.

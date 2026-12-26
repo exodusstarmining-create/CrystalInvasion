@@ -1,0 +1,119 @@
+Dec 26 20:01:59: aslmanager starting
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing data store /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/asl
+Dec 26 20:01:59: Data Store Size = 1083
+Dec 26 20:01:59: Data Store YMD Files (TTL = 7 days)
+Dec 26 20:01:59:   2026.12.26.G80.asl   540 (age 0)
+Dec 26 20:01:59: Data Store AUX Directories
+Dec 26 20:01:59: Data Store BB.AUX Directories
+Dec 26 20:01:59: Data Store BB Files
+Dec 26 20:01:59:   BB.2027.12.31.G80.asl   543 (age 0)
+Dec 26 20:01:59: Start YMD File Scan
+Dec 26 20:01:59: Finished YMD File Scan
+Dec 26 20:01:59: Start AUX Directory Scan
+Dec 26 20:01:59: Finished AUX Directory Scan
+Dec 26 20:01:59: Start BB.AUX Directory Scan
+Dec 26 20:01:59: Finished BB.AUX Directory Scan
+Dec 26 20:01:59: Start BB Scan
+Dec 26 20:01:59: Finished BB Scan
+Dec 26 20:01:59: Data Store Size = 1083
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.asl
+Dec 26 20:01:59: Checking file /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/system.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     ignore src file system.log since it is internal and syslogd will checkpoint it when it needs to be renamed
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: - Check total storage used - MAX = 52428800
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing data store /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/asl
+Dec 26 20:01:59: Data Store Size = 1083
+Dec 26 20:01:59: Data Store YMD Files (TTL = 7 days)
+Dec 26 20:01:59:   2026.12.26.G80.asl   540 (age 0)
+Dec 26 20:01:59: Data Store AUX Directories
+Dec 26 20:01:59: Data Store BB.AUX Directories
+Dec 26 20:01:59: Data Store BB Files
+Dec 26 20:01:59:   BB.2027.12.31.G80.asl   543 (age 0)
+Dec 26 20:01:59: Start YMD File Scan
+Dec 26 20:01:59: Finished YMD File Scan
+Dec 26 20:01:59: Start AUX Directory Scan
+Dec 26 20:01:59: Finished AUX Directory Scan
+Dec 26 20:01:59: Start BB.AUX Directory Scan
+Dec 26 20:01:59: Finished BB.AUX Directory Scan
+Dec 26 20:01:59: Start BB Scan
+Dec 26 20:01:59: Finished BB Scan
+Dec 26 20:01:59: Data Store Size = 1083
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing data store /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/eventmonitor
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing data store /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/performance
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing data store /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/DiagnosticMessages
+Dec 26 20:01:59: Finished processing module com.apple.asl
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.NanoFindMy-UserStudy
+Dec 26 20:01:59: Checking file /var/mobile/Library/Logs/com.apple.NanoFindMy-UserStudy.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Finished processing module com.apple.NanoFindMy-UserStudy
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.nano-fmld
+Dec 26 20:01:59: Checking file /var/mobile/Library/Logs/CrashReporter/DiagnosticLogs/com.apple.nano-fmld.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Finished processing module com.apple.nano-fmld
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.nanosetup
+Dec 26 20:01:59: Checking file /var/mobile/Library/Logs/CrashReporter/DiagnosticLogs/com.apple.nanosetup.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Finished processing module com.apple.nanosetup
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.contacts.ContactsAutocomplete
+Dec 26 20:01:59: Checking file /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/com.apple.contacts.ContactsAutocomplete/Probes.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: - Check total storage used - MAX = 209715200
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Checking file /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/com.apple.contacts.ContactsAutocomplete/Sorting.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: - Check total storage used - MAX = 209715200
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Checking file /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/com.apple.contacts.ContactsAutocomplete/Performance.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: - Check total storage used - MAX = 209715200
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Checking file /Users/runner/Library/Logs/CoreSimulator/94469864-2784-435A-B686-A90C7264FCCE/com.apple.contacts.ContactsAutocomplete/Debug.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: - Check total storage used - MAX = 209715200
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Finished processing module com.apple.contacts.ContactsAutocomplete
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: Processing module com.apple.networking.boringssl
+Dec 26 20:01:59: Checking file /Library/Logs/CrashReporter/com.apple.networking.boringssl.log
+Dec 26 20:01:59: - Rename, move to destination directory, and compress as required
+Dec 26 20:01:59:     no src files
+Dec 26 20:01:59: - Check for expired files - TTL = 7 days
+Dec 26 20:01:59:     no dst files
+Dec 26 20:01:59: Finished processing module com.apple.networking.boringssl
+Dec 26 20:01:59: ----------------------------------------
+Dec 26 20:01:59: aslmanager finished
