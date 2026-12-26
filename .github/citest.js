@@ -10,6 +10,8 @@
   say('page ' + JSON.stringify({ size: innerWidth + 'x' + innerHeight + '@' + devicePixelRatio, safe: ['top', 'right', 'bottom', 'left'].map(inset), canvas: document.getElementById('cv').getBoundingClientRect().toJSON(),
     version: document.getElementById('verTap').textContent, app: Object.keys(window.CIApp || {}).length, saved: !!localStorage.getItem('ciSave'), scores: g.scores }));
   if (window.CI_AUTO) setTimeout(() => { if (g.state === 'title') g.startGame(); }, 14000);      // the iPhone Duo run has nobody to press Play
+  // how long the page really took: frames drawn and seconds since it opened, until the menu
+  let frames = 0; const t0 = performance.now(), n0 = Date.now(); (function f() { frames++; if (g.state !== 'intro') say('menu after ' + Math.round(performance.now()) + ' ms, ' + frames + ' frames in ' + (Date.now() - n0) + ' ms'); else requestAnimationFrame(f); })();
   let last = '';
   setInterval(() => {
     const st = JSON.stringify({ state: g.state, on: [...document.querySelectorAll('.ov.on')].map(e => e.id).join(), level: g.level, score: g.score, lives: g.lives, shots: g.shotsFired,

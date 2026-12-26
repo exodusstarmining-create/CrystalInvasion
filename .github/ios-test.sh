@@ -45,7 +45,7 @@ duo() {
   sleep 12; $C screenshot "$D/1-menu.png" > /dev/null 2>&1; sleep 14; $C screenshot "$D/2-playing.png" > /dev/null 2>&1
   $C rotate portrait > "$D/turn.txt" 2>&1; sleep 4; $C screenshot "$D/3-upright.png" > /dev/null 2>&1
   $C close --duration 1.5 > /dev/null 2>&1; sleep 4; $C screenshot "$D/4-folded.png" > /dev/null 2>&1
-  while IFS= read -r l; do note "iphone-duo-open: $l"; done < <(grep -E "^(app: |page |FAIL)" "$D/page.txt" | cut -c1-600)
+  while IFS= read -r l; do note "iphone-duo-open: $l"; done < <(grep -E "^(app: |page |menu |FAIL)" "$D/page.txt" | cut -c1-600)
   note "iphone-duo-open: last state: $(grep '^state ' "$D/page.txt" | tail -1 | cut -c1-400)"
 }
 for SPEC in $PLAN; do

@@ -41,7 +41,7 @@ final class PlayTest: XCTestCase {
         let message = app.webViews.staticTexts["Our app wants to stay free for you"].firstMatch
         let question = phone.alerts.firstMatch
         let consent = app.webViews.buttons["Consent"].firstMatch
-        let until = Date().addingTimeInterval(45)
+        let until = Date().addingTimeInterval(120)
         var answered = false
         while !answered && Date() < until {
             if question.exists {
@@ -52,8 +52,9 @@ final class PlayTest: XCTestCase {
                 answered = true
             } else if message.exists {
                 note("Google's message shown")
-                app.webViews.buttons["Continue"].firstMatch.tap()
-                sleep(1)
+                let go = app.webViews.buttons["Continue"].firstMatch
+                if go.waitForExistence(timeout: 3) && go.isHittable { go.tap() }      // it may be on its way out already
+                sleep(2)
             } else if consent.exists {
                 shot("02b-consent"); note("consent message shown"); consent.tap()
             } else { sleep(1) }
@@ -100,7 +101,11 @@ final class PlayTest: XCTestCase {
         // closed and opened again: the saved game and the choices must still be there
         app.terminate()
         app.launch()
-        sleep(9)
+        let again = Date()
+        // GitHub's simulators can be very slow to start: wait for the menu itself, not for a number of seconds
+        let back = app.webViews.buttons["Settings"].firstMatch.waitForExistence(timeout: 120)
+        note("menu after the restart: \(back), \(Int(Date().timeIntervalSince(again))) s after opening")
+        sleep(2)
         note("asked again after a restart: \(phone.alerts.count > 0)")
         note("saved game offered: \(app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Continue'")).firstMatch.exists)")
         shot("09b-menu-after-restart")
