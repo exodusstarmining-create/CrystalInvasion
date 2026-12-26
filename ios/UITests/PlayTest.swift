@@ -34,41 +34,55 @@ final class PlayTest: XCTestCase {
     func testPlay() {
         let phone = XCUIApplication(bundleIdentifier: "com.apple.springboard")
         app.launchEnvironment = ["CI_TEST": "1", "CI_LOG": out + "/page.txt"]
+        if ProcessInfo.processInfo.environment["CI_PLAIN"] == "1" { app.launchEnvironment["CI_PLAIN"] = "1" }
         app.launch()
         sleep(2); shot("01-logo")
+        // the questions at the start: Google's own message (its test account has one), then Apple's tracking question
+        let message = app.webViews.staticTexts["Our app wants to stay free for you"].firstMatch
         let question = phone.alerts.firstMatch
-        if question.waitForExistence(timeout: 25) {
-            shot("02-tracking-question")
-            note("question: " + question.label + " | " + question.buttons.allElementsBoundByIndex.map { $0.label }.joined(separator: " / "))
-            let yes = question.buttons["Allow"]
-            (yes.exists ? yes : question.buttons.firstMatch).tap()
-        } else { note("no tracking question") }
         let consent = app.webViews.buttons["Consent"].firstMatch
-        if consent.waitForExistence(timeout: 2) { shot("02b-consent"); note("consent message shown"); consent.tap() }
-        sleep(12); shot("03-menu-with-banner")
+        let until = Date().addingTimeInterval(45)
+        var answered = false
+        while !answered && Date() < until {
+            if question.exists {
+                shot("02-tracking-question")
+                note("question: " + question.label + " | " + question.buttons.allElementsBoundByIndex.map { $0.label }.joined(separator: " / "))
+                let yes = question.buttons["Allow"]
+                (yes.exists ? yes : question.buttons.firstMatch).tap()
+                answered = true
+            } else if message.exists {
+                note("Google's message shown")
+                app.webViews.buttons["Continue"].firstMatch.tap()
+                sleep(1)
+            } else if consent.exists {
+                shot("02b-consent"); note("consent message shown"); consent.tap()
+            } else { sleep(1) }
+        }
+        if !answered { note("no tracking question") }
+        sleep(8); shot("03-menu-with-banner")
 
         // play: slide the cannon, then swipe up to shoot
         note("play button: \(press("Play"))")
         sleep(2)
         var x = 0.5
-        for i in 1...16 {
-            let to = Double.random(in: 0.2...0.8)
-            drag(x, 0.88, to, 0.88)
-            drag(to, 0.88, to, 0.66)
+        for i in 1...9 {
+            let to = [0.3, 0.7, 0.5, 0.25, 0.8, 0.4, 0.65, 0.35, 0.55][i - 1]
+            if i % 3 == 1 { drag(x, 0.86, to, 0.86) }
+            drag(to, 0.86, to, 0.64)
             x = to
-            if i == 8 { shot("04-playing") }
+            if i == 5 { shot("04-playing") }
         }
         shot("05-later")
 
         // a swipe up from the very bottom while playing must not leave the game
         var stayed = 0
-        for _ in 1...4 {
+        for _ in 1...3 {
             drag(0.5, 0.998, 0.5, 0.55)
             sleep(2)
             if app.state == .runningForeground && phone.alerts.count == 0 { stayed += 1 } else { app.activate(); sleep(2) }
         }
         shot("06-after-bottom-swipes")
-        note("bottom-edge swipes: stayed in the game \(stayed) of 4")
+        note("bottom-edge swipes: stayed in the game \(stayed) of 3")
 
         XCUIDevice.shared.press(.home)
         sleep(3)

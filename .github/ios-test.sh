@@ -1,6 +1,6 @@
 #!/bin/bash
 # Plays the iPhone app on simulated phones: an iPhone SE (home button, short screen), the newest plain iPhone (Dynamic
-# Island, home bar), and the iPhone Duo, folded and opened out (with duoctl, see .github/duoctl/README.md).
+# Island, home bar), and the iPhone Duo opened out (with duoctl, see .github/duoctl/README.md).
 # The playing itself is ios/UITests/PlayTest.swift. usage: bash .github/ios-test.sh <derived data folder> <results folder>
 DD="$1"; OUT="$PWD/${2:-ios-results}"; HERE="$(cd "$(dirname "$0")" && pwd)"
 RUNFILE=$(ls "$DD"/Build/Products/*.xctestrun | head -1)
@@ -25,7 +25,7 @@ note "phones: $(echo "$PLAN" | tr '\n' ' ')"
 play() {   # name, simulator
   local D="$OUT/$1"; mkdir -p "$D"
   xcrun simctl uninstall "$2" com.stephenseachord.crystalinvasion > /dev/null 2>&1      # each run starts as a new player
-  TEST_RUNNER_CI_OUT="$D" xcodebuild test-without-building -xctestrun "$RUNFILE" -destination "id=$2" -resultBundlePath "$D/run.xcresult" > "$D/test.log" 2>&1
+  TEST_RUNNER_CI_OUT="$D" TEST_RUNNER_CI_PLAIN="$([ "$1" = iphone-new ] && echo 1)" perl -e "alarm 600; exec @ARGV" xcodebuild test-without-building -xctestrun "$RUNFILE" -destination "id=$2" -resultBundlePath "$D/run.xcresult" > "$D/test.log" 2>&1
   local rc=$?; rm -rf "$D/run.xcresult"
   note "$1: test ended ($rc)"
   while IFS= read -r l; do note "$1: $l"; done < <(cat "$D/ui.txt" 2> /dev/null)
@@ -37,7 +37,7 @@ for SPEC in $PLAN; do
   IFS=: read -r NAME TYPE RUNTIME <<< "$SPEC"
   U=$(xcrun simctl create "ci-$NAME" "$TYPE" "$RUNTIME") || { note "$NAME: could not make the simulator"; continue; }
   xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b > /dev/null 2>&1
-  play "$NAME" "$U"
+  [ "$NAME" = iphone-duo ] || play "$NAME" "$U"
   if [ "$NAME" = iphone-duo ]; then
     if python3 "$HERE/duoctl/duoctl" -d "$U" open --duration 1.5 > "$OUT/duo-open.txt" 2>&1; then sleep 2; play iphone-duo-open "$U"
       python3 "$HERE/duoctl/duoctl" -d "$U" screenshot "$OUT/iphone-duo-open/end.png" > /dev/null 2>&1

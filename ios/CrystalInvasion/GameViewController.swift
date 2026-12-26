@@ -84,7 +84,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKScript
         web.scrollView.backgroundColor = .clear
         web.scrollView.isScrollEnabled = false
         web.scrollView.bounces = false
-        web.scrollView.contentInsetAdjustmentBehavior = .never   // the game keeps clear of the home bar itself
+        web.scrollView.contentInsetAdjustmentBehavior = .never   // the page is already clear of the notch and the home bar
         web.allowsLinkPreview = false
         web.allowsBackForwardNavigationGestures = false
         web.navigationDelegate = self
@@ -96,7 +96,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKScript
         NSLayoutConstraint.activate([web.topAnchor.constraint(equalTo: strip.bottomAnchor),
                                      web.leadingAnchor.constraint(equalTo: safe.leadingAnchor),
                                      web.trailingAnchor.constraint(equalTo: safe.trailingAnchor),
-                                     web.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
+                                     web.bottomAnchor.constraint(equalTo: safe.bottomAnchor)])      // clear of the home bar
         webView = web
     }
 

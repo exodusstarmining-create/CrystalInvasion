@@ -13,7 +13,7 @@
   setInterval(() => {
     const st = JSON.stringify({ state: g.state, on: [...document.querySelectorAll('.ov.on')].map(e => e.id).join(), level: g.level, score: g.score, lives: g.lives, shots: g.shotsFired,
       fps: Math.round(g.fps), sound: g.AC && g.AC.state, music: g.MUS.cur && g.MUS.cur.k + (g.MUS.cur.ready ? '' : ' loading'), art: !!g.art('gems'), priv: g.priv });
-    if (st !== last) say('state ' + st); last = st;
+    const key = st.replace(/"fps":\d+/, ''); if (key !== last || g.state === 'play') say('state ' + st); last = key;
   }, 2000);
   setInterval(() => { const n = ['btnNext', 'btnCont'].map(i => document.getElementById(i)).find(e => e.offsetParent); if (n) n.click(); }, 3000);   // carry on after a level or a lost run
   // the music on this phone: are the files whole, do both layers match, and is the join in each loop where it should be?

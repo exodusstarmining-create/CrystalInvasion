@@ -62,30 +62,51 @@ final class BannerAds: NSObject, BannerViewDelegate {
         askAgain = false
         let ask = RequestParameters()
         ask.isTaggedForUnderAgeOfConsent = under18
+        #if DEBUG
+        if ProcessInfo.processInfo.environment["CI_PLAIN"] != nil {     // one test phone plays without Google's test message
+            askTracking { [weak self] in self?.begin() }
+            return
+        }
+        #endif
         consent.requestConsentInfoUpdate(with: ask) { [weak self] error in
-            guard let self = self else { return }
-            if let error = error {                      // no internet, most likely: try again when the player comes back
-                self.note("consent check: \(error.localizedDescription)")
-                self.changed()
-                self.askTracking { self.begin(); self.askAgain = !self.starting }
-                return
-            }
-            ConsentForm.loadAndPresentIfRequired(from: self.screen) { [weak self] error in
+            let problem = error?.localizedDescription
+            DispatchQueue.main.async { self?.checked(problem) }
+        }
+    }
+
+    private func checked(_ problem: String?) {
+        if let problem = problem {                      // no internet, most likely: try again when the player comes back
+            note("consent check: \(problem)")
+            changed()
+            askTracking { [weak self] in
                 guard let self = self else { return }
-                if let error = error { self.note("consent message: \(error.localizedDescription)") }
+                self.begin()
+                self.askAgain = !self.starting
+            }
+            return
+        }
+        ConsentForm.loadAndPresentIfRequired(from: screen) { [weak self] error in
+            let problem = error?.localizedDescription
+            DispatchQueue.main.async {
+                guard let self = self else { return }
+                if let problem = problem { self.note("consent message: \(problem)") }
                 self.changed()
-                self.askTracking { self.begin() }
+                self.askTracking { [weak self] in self?.begin() }
             }
         }
     }
 
     /// Apple's "Allow to track?" question. Not asked when the answer could change nothing: a player under 18, one who has
     /// turned personalized ads off, or one who has just said no to Google's consent message in Europe.
-    private func askTracking(_ then: @escaping () -> Void) {
+    private func askTracking(_ then: @escaping @MainActor () -> Void) {
         let store = UserDefaults.standard
         let refused = store.integer(forKey: "IABTCF_gdprApplies") == 1
             && !(store.string(forKey: "IABTCF_PurposeConsents") ?? "").hasPrefix("1")
-        guard personal, !refused, ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { then(); return }
+        guard personal, !refused, ATTrackingManager.trackingAuthorizationStatus == .notDetermined else {
+            note("tracking question: not needed (\(ATTrackingManager.trackingAuthorizationStatus.rawValue))")
+            then()
+            return
+        }
         ATTrackingManager.requestTrackingAuthorization { [weak self] status in
             DispatchQueue.main.async {
                 self?.note("tracking question: " + (status == .authorized ? "allowed" : status == .notDetermined ? "not shown" : "not allowed"))
@@ -174,18 +195,22 @@ final class BannerAds: NSObject, BannerViewDelegate {
     /// Google's own screen for changing an earlier answer to the consent message.
     func showConsent() {
         ConsentForm.presentPrivacyOptionsForm(from: screen) { [weak self] error in
-            guard let self = self else { return }
-            if let error = error { self.note("consent choices: \(error.localizedDescription)") }
-            self.changed()
-            if !self.ready {
-                self.begin()
-            } else if self.allowed {
-                self.load()
-            } else {
-                self.retry?.cancel()
-                self.view?.removeFromSuperview()
-                self.view = nil
-            }
+            let problem = error?.localizedDescription
+            DispatchQueue.main.async { self?.consentChanged(problem) }
+        }
+    }
+
+    private func consentChanged(_ problem: String?) {
+        if let problem = problem { note("consent choices: \(problem)") }
+        changed()
+        if !ready {
+            begin()
+        } else if allowed {
+            load()
+        } else {
+            retry?.cancel()
+            view?.removeFromSuperview()
+            view = nil
         }
     }
 

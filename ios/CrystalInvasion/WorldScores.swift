@@ -61,10 +61,11 @@ final class WorldScores {
             guard best > store.integer(forKey: "sent_" + mode), !sending.contains(mode) else { continue }
             sending.insert(mode)
             GKLeaderboard.submitScore(best, context: 0, player: GKLocalPlayer.local, leaderboardIDs: [board]) { [weak self] error in
+                let problem = error?.localizedDescription
                 DispatchQueue.main.async {
                     self?.sending.remove(mode)
-                    if let error = error { self?.note("score for \(mode) will be sent later: \(error.localizedDescription)") }
-                    else { store.set(best, forKey: "sent_" + mode) }
+                    if let problem = problem { self?.note("score for \(mode) will be sent later: \(problem)") }
+                    else { UserDefaults.standard.set(best, forKey: "sent_" + mode) }
                 }
             }
         }
