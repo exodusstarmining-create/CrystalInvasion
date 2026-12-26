@@ -1,0 +1,33 @@
+phones: iphone-se:com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-new:com.apple.CoreSimulator.SimDeviceType.iPhone-17:com.apple.CoreSimulator.SimRuntime.iOS-27-2 iphone-duo:com.apple.CoreSimulator.SimDeviceType.iPhone-Duo:com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4 
+iphone-new: test ended (0)
+iphone-new: question: Allow “Crystal Invasion” to track your activity across other companies’ apps and websites? | Ask App Not to Track / Allow / Ask App Not to Track / Allow
+iphone-new: play button: true
+iphone-new: bottom-edge swipes: stayed in the game 3 of 3
+iphone-new: home button leaves the game: false
+iphone-new: paused on return: true
+iphone-new: menu after the restart: true, 21 s after opening
+iphone-new: asked again after a restart: false
+iphone-new: saved game offered: true
+iphone-new: DONE
+iphone-new: page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+iphone-new: app: store age range: unknown (no answer in time)
+iphone-new: app: tracking question: allowed
+iphone-new: music title 87.873 s (made 87.873), join match 0.996
+iphone-new: app: banner showing (Google's test ad), personalized: true
+iphone-new: music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+iphone-new: music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+iphone-new: music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+iphone-new: app: new best on medium: 4850000
+iphone-new: app: Game Center: not available (The requested operation could not be completed because local player has not been authenticated.)
+iphone-new: page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":true,"scores":{"medium":{"score":4850000,"level":1},"biggest":35}}
+iphone-new: app: store age range: unknown (no answer in time)
+iphone-new: app: tracking question: not needed (3)
+iphone-new: app: personalized ads: off
+iphone-new: app: tracking question: not needed (3)
+iphone-new: last state: state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":54,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+iphone-new: 2026-12-26 19:42:16.843 xcodebuild[4082:18042] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-new: 2026-12-26 19:44:51.199 xcodebuild[4082:18042] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+iphone-new: opening 120: FAIL the game did not start
+iphone-new: opening 120:  | 
+iphone-new: opening 120: FAIL the game did not start
+iphone-new: opening 120:  | 

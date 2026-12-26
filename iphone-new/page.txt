@@ -1,0 +1,69 @@
+page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":false,"scores":{}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":64,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+menu after 7049 ms, 201 frames in 6080 ms, Continue offered: false
+state {"state":"title","on":"ovMenu","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: store age range: unknown (no answer in time)
+app: tracking question: allowed
+state {"state":"play","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":44,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":56,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":59,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":56,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":1,"fps":57,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":1,"fps":60,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":1,"fps":57,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":1,"fps":58,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":2,"fps":57,"sound":"running","music":"game1 loading","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+music title 87.873 s (made 87.873), join match 0.996
+app: banner showing (Google's test ad), personalized: true
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":2,"fps":57,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":2,"fps":43,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":500000,"lives":3,"shots":3,"fps":58,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":50,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":55,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":59,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":58,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+music game1 96.600 s (made 96.600), join match 0.999 | 96.600 s (made 96.600), join match 0.987
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":57,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":55,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":3,"fps":56,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+music game2 103.457 s (made 103.457), join match 0.988 | 103.457 s (made 103.457), join match 0.978
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":4,"fps":55,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":4,"fps":58,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":4,"fps":59,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":4,"fps":61,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":4,"fps":62,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":5,"fps":59,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+music boss 82.886 s (made 82.886), join match 0.998 | 82.886 s (made 82.886), join match 0.974
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":5,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":5,"fps":58,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":6,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":6,"fps":61,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":3,"shots":7,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":3650000,"lives":2,"shots":8,"fps":54,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":8,"fps":41,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":44,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":50,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":58,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":60,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":52,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"play","on":"","level":1,"score":4850000,"lives":2,"shots":9,"fps":54,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"paused","on":"ovPause","level":1,"score":4850000,"lives":2,"shots":9,"fps":43,"sound":"suspended","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"paused","on":"ovPause","level":1,"score":4850000,"lives":2,"shots":9,"fps":44,"sound":"interrupted","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"paused","on":"ovPause","level":1,"score":4850000,"lives":2,"shots":9,"fps":55,"sound":"running","music":"game1","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: new best on medium: 4850000
+state {"state":"title","on":"ovMenu","level":1,"score":4850000,"lives":2,"shots":9,"fps":61,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"title","on":"ovScores","level":1,"score":4850000,"lives":2,"shots":9,"fps":61,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: Game Center: not available (The requested operation could not be completed because local player has not been authenticated.)
+page {"size":"402x722@3","safe":[0,0,0,0],"canvas":{"x":0.5,"y":0,"width":401,"height":722,"top":0,"right":401.5,"bottom":722,"left":0.5},"version":"Version 0.27","app":10,"saved":true,"scores":{"medium":{"score":4850000,"level":1},"biggest":35}}
+state {"state":"intro","on":"","level":1,"score":0,"lives":3,"shots":0,"fps":59,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+menu after 16189 ms, 191 frames in 5350 ms, Continue offered: true
+state {"state":"title","on":"ovMenu","level":1,"score":0,"lives":3,"shots":0,"fps":57,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: store age range: unknown (no answer in time)
+app: tracking question: not needed (3)
+state {"state":"title","on":"ovPrefs","level":1,"score":0,"lives":3,"shots":0,"fps":61,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+state {"state":"title","on":"ovPriv","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title","art":true,"priv":{"personal":true,"locked":false,"consent":false}}
+app: personalized ads: off
+app: tracking question: not needed (3)
+state {"state":"title","on":"ovPriv","level":1,"score":0,"lives":3,"shots":0,"fps":60,"sound":"running","music":"title","art":true,"priv":{"personal":false,"locked":false,"consent":false}}

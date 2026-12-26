@@ -1,0 +1,9 @@
+question: Allow “Crystal Invasion” to track your activity across other companies’ apps and websites? | Ask App Not to Track / Allow / Ask App Not to Track / Allow
+play button: true
+bottom-edge swipes: stayed in the game 3 of 3
+home button leaves the game: false
+paused on return: true
+menu after the restart: true, 21 s after opening
+asked again after a restart: false
+saved game offered: true
+DONE
