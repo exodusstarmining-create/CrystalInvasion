@@ -98,7 +98,6 @@ jobs:
           git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BRANCH" 2>&1 | sed "s/$TOKEN/***/g" | tail -2
 
   testflight:
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.testflight }}
     runs-on: xcode-27
     timeout-minutes: 45
     steps:
@@ -122,8 +121,9 @@ jobs:
           cp -R app/src/main/assets/. ios/CrystalInvasion/Game/
           which xcodegen || brew install xcodegen
 
-      - name: Send it to TestFlight
+      - name: Build the App Store version (and send it to TestFlight when asked)
         env:
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.testflight) && '0' || '1' }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}

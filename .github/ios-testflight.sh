@@ -1,11 +1,14 @@
 #!/bin/bash
 # Builds the iPhone app for the App Store, signs it through the Apple account's App Store Connect API key (kept in
 # GitHub's secrets, never in the repository) and sends it to TestFlight.
+# With DRY_RUN=1 it only builds that version and checks it, and sends nothing (every test run does this).
 # Needs four repository secrets: APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY (the whole text of the .p8 file).
 set -e
+if [ "$DRY_RUN" = 1 ]; then APPLE_TEAM_ID=""; else
 for v in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID ASC_KEY; do
   if [ -z "${!v}" ]; then echo "::error title=testflight::the $v secret is missing"; exit 1; fi
 done
+fi
 mkdir -p ios-results build
 KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
 printf '%s\n' "$ASC_KEY" > "$KEY"
@@ -41,6 +44,15 @@ APPDIR=build/CrystalInvasion.xcarchive/Products/Applications/CrystalInvasion.app
 find "$APPDIR" -name '*.framework' -prune -exec codesign --force --sign - {} \;
 codesign --force --sign - --entitlements ios/CrystalInvasion/CrystalInvasion.entitlements "$APPDIR"
 codesign -d --entitlements - --xml "$APPDIR" 2> /dev/null | grep -q game-center || { echo "::error title=archive::the Game Center permission is missing"; exit 1; }
+
+if [ "$DRY_RUN" = 1 ]; then
+  codesign -d --entitlements - --xml "$APPDIR" 2> /dev/null > ios-results/entitlements.xml
+  /usr/libexec/PlistBuddy -c Print "$APPDIR/Info.plist" | grep -E "CFBundle(Identifier|ShortVersionString|Version) |GADApp|CIBanner|MinimumOS" | tee ios-results/app-info.txt
+  otool -L "$APPDIR/CrystalInvasion" | grep -i "agerange" >> ios-results/app-info.txt
+  find "$APPDIR" -name '*.xcprivacy' >> ios-results/app-info.txt; du -sh "$APPDIR" >> ios-results/app-info.txt
+  echo "::notice title=testflight::dry run: the App Store version builds and carries its permissions; nothing was sent"
+  exit 0
+fi
 
 cat > build/export.plist <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
