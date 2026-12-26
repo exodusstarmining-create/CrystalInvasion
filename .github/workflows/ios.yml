@@ -1,0 +1,111 @@
+# Builds Crystal Invasion for iPhone on one of GitHub's Macs (Xcode 27), plays it on simulated iPhones, and puts the
+# results on the "ios-output" branch: pictures, what the test saw, the build log.
+# Mac build time counts ten times against GitHub's free monthly minutes, so this runs only when started by hand (Actions
+# tab, or by a push to the "ios-try" branch). Started by hand with "Send to TestFlight" ticked, it also builds the App
+# Store version and sends it to TestFlight (.github/ios-testflight.sh).
+name: Build for iPhone
+
+on:
+  workflow_dispatch:
+    inputs:
+      testflight:
+        description: 'Send to TestFlight'
+        type: boolean
+        default: false
+      test:
+        description: 'Play it on the simulators first'
+        type: boolean
+        default: true
+  push:
+    branches: [ ios-try ]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-output
+  cancel-in-progress: true
+
+jobs:
+  iphone:
+    runs-on: xcode-27
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5
+        with:
+          persist-credentials: false
+
+      - name: Xcode on this Mac
+        run: |
+          X=$(ls -d /Applications/Xcode_27*.app 2> /dev/null | sort -V | tail -1)
+          if [ -n "$X" ]; then sudo xcode-select -s "$X/Contents/Developer"; fi
+          echo "::notice title=xcode::$(xcodebuild -version | tr '\n' ' ')"
+
+      - name: The versions must match
+        run: |
+          GAME=$(sed -nE "s/^const VERSION = '([^']+)'.*/\1/p" app/src/main/assets/index.html)
+          APP=$(sed -nE 's/.*MARKETING_VERSION: "([0-9.]+)".*/\1/p' ios/project.yml)
+          echo "game $GAME, iPhone app $APP"
+          [ -n "$GAME" ] && [ "$GAME" = "$APP" ] || { echo "::error title=version::the game says $GAME, ios/project.yml says $APP"; exit 1; }
+
+      - name: The game, with the test script beside it (test builds only)
+        run: |
+          mkdir -p ios/CrystalInvasion/Game
+          cp -R app/src/main/assets/. ios/CrystalInvasion/Game/
+          cp .github/citest.js ios/CrystalInvasion/Game/citest.js
+
+      - name: Make the Xcode project
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+          HOMEBREW_NO_INSTALL_CLEANUP: '1'
+        run: |
+          which xcodegen || brew install xcodegen
+          cd ios && xcodegen generate
+
+      - name: Build for the iPhone simulator
+        if: ${{ github.event_name == 'push' || inputs.test }}
+        run: |
+          mkdir -p ios-results
+          xcodebuild -project ios/CrystalInvasion.xcodeproj -scheme CrystalInvasion -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 \
+            CODE_SIGN_IDENTITY=- build-for-testing > ios-results/build.log 2>&1 || RC=$?
+          grep -E "error:|warning:" ios-results/build.log | grep -v "SourcePackages" | sort -u | head -40 > ios-results/build-problems.txt || true
+          while IFS= read -r l; do echo "::warning title=build::$(echo "$l" | cut -c1-400)"; done < ios-results/build-problems.txt
+          tail -5 ios-results/build.log
+          exit ${RC:-0}
+
+      - name: Play it on simulated iPhones
+        if: ${{ github.event_name == 'push' || inputs.test }}
+        continue-on-error: true
+        run: bash .github/ios-test.sh build ios-results
+
+      - name: Send it to TestFlight
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.testflight }}
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.ASC_KEY }}
+        run: bash .github/ios-testflight.sh
+
+      - name: Put the results on the ios-output branch
+        if: always()
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          mkdir -p /tmp/iout
+          cp -r ios-results/. /tmp/iout/ 2> /dev/null
+          echo "${GITHUB_SHA}" > /tmp/iout/built-from-commit.txt
+          cd /tmp/iout
+          gzip -f build.log archive.log 2> /dev/null
+          git init -q -b ios-output
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "iPhone build of ${GITHUB_SHA}"
+          OUT=$(git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ios-output 2>&1); RC=$?
+          OUT="${OUT//$TOKEN/***}"
+          echo "::notice title=push::rc=$RC $(echo "$OUT" | tr '\n' ' ' | cut -c1-600)"
+          exit $RC

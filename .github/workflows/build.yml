@@ -7,6 +7,7 @@ name: Build for Google Play
 on:
   push:
     branches: [ main ]
+    paths-ignore: [ 'ios/**', '.github/ios-*', '.github/citest.js', '.github/duoctl/**', '.github/workflows/ios.yml', 'README.md' ]   # the iPhone app has its own build
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,91 @@
+# The Xcode project for Crystal Invasion on iPhone, written as a recipe: GitHub's Mac builds the project from it
+# (XcodeGen) each time, so nothing here needs a Mac. The game itself is the Android app's folder,
+# app/src/main/assets/, copied into CrystalInvasion/Game/ at build time.
+name: CrystalInvasion
+options:
+  bundleIdPrefix: com.stephenseachord
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+packages:
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads.git
+    exactVersion: 13.13.0
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git
+    exactVersion: 3.1.0
+settings:
+  base:
+    MARKETING_VERSION: "0.27"           # keep the same as the game's own version (About) and the Android app
+    CURRENT_PROJECT_VERSION: "1"        # the build number; the GitHub build sets its own for each upload
+    SWIFT_VERSION: "5.0"
+    # ---- Ads (Google AdMob). These are Google's own test IDs: the banner says "Test Ad" and earns nothing.
+    # When the iPhone version is added to Stephen's AdMob account, the two IDs it gives go in the Release part below.
+    CI_ADMOB_APP_ID: ca-app-pub-3940256099942544~1458002511
+    CI_BANNER_ID: ca-app-pub-3940256099942544/2934735716
+targets:
+  CrystalInvasion:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: CrystalInvasion
+        excludes:
+          - "Game"
+          - "Game/**"
+      - path: CrystalInvasion/Game
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+      - sdk: GameKit.framework
+      - sdk: DeclaredAgeRange.framework
+        weak: true                      # newer than the oldest iOS the game runs on
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stephenseachord.crystalinvasion
+        PRODUCT_NAME: CrystalInvasion
+        INFOPLIST_FILE: CrystalInvasion/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: CrystalInvasion/CrystalInvasion.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        OTHER_LDFLAGS: "$(inherited) -ObjC"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+  CrystalInvasionUITests:               # plays the game on the simulator with real touches (UITests/PlayTest.swift)
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: UITests
+    dependencies:
+      - target: CrystalInvasion
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stephenseachord.crystalinvasion.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  CrystalInvasion:
+    build:
+      targets:
+        CrystalInvasion: all
+        CrystalInvasionUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - CrystalInvasionUITests
+    archive:
+      config: Release
