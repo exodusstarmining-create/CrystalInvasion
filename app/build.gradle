@@ -60,4 +60,7 @@ dependencies {
     implementation 'com.google.android.ump:user-messaging-platform:4.0.0'                  // Google's consent message
     implementation 'com.google.android.gms:play-services-games-v2:22.1.0'                  // World scores
     implementation 'com.google.android.play:age-signals:0.0.6'                             // the store's age range
+    constraints {      // Google's kits ask for a very old version of this one, and Play Console reports it as outdated
+        implementation 'androidx.fragment:fragment:1.8.9'
+    }
 }
