@@ -63,11 +63,12 @@ find "$APPDIR" -name '*.framework' -prune -exec codesign --force --sign - {} \;
 codesign --force --sign - --entitlements ios/CrystalInvasion/CrystalInvasion.entitlements "$APPDIR"
 codesign -d --entitlements - --xml "$APPDIR" 2> /dev/null | grep -q game-center || { echo "::error title=archive::the Game Center permission is missing"; exit 1; }
 
+codesign -d --entitlements - --xml "$APPDIR" 2> /dev/null > ios-results/entitlements.xml
+/usr/libexec/PlistBuddy -c Print "$APPDIR/Info.plist" | grep -E "CFBundle(Identifier|ShortVersionString|Version) |GADApp|CIBanner|MinimumOS" | tee ios-results/app-info.txt
+otool -L "$APPDIR/CrystalInvasion" | grep -i "agerange" >> ios-results/app-info.txt
+find "$APPDIR" -name '*.xcprivacy' >> ios-results/app-info.txt; du -sh "$APPDIR" >> ios-results/app-info.txt
+grep -q "GADApplicationIdentifier = ca-app-pub-6714606471095169~5005687030" ios-results/app-info.txt && grep -q "CIBannerID = ca-app-pub-6714606471095169/5336501700" ios-results/app-info.txt || { echo "::error title=archive::the iPhone app's own ad IDs are not in the app"; exit 1; }
 if [ "$DRY_RUN" = 1 ]; then
-  codesign -d --entitlements - --xml "$APPDIR" 2> /dev/null > ios-results/entitlements.xml
-  /usr/libexec/PlistBuddy -c Print "$APPDIR/Info.plist" | grep -E "CFBundle(Identifier|ShortVersionString|Version) |GADApp|CIBanner|MinimumOS" | tee ios-results/app-info.txt
-  otool -L "$APPDIR/CrystalInvasion" | grep -i "agerange" >> ios-results/app-info.txt
-  find "$APPDIR" -name '*.xcprivacy' >> ios-results/app-info.txt; du -sh "$APPDIR" >> ios-results/app-info.txt
   echo "::notice title=testflight::dry run: the App Store version builds and carries its permissions; nothing was sent"
   exit 0
 fi
