@@ -1,0 +1,11 @@
+    GADApplicationIdentifier = ca-app-pub-6714606471095169~5005687030
+    CIBannerID = ca-app-pub-6714606471095169/5336501700
+    CFBundleShortVersionString = 1.0
+    MinimumOSVersion = 18.0
+    CFBundleVersion = 123
+    CFBundleIdentifier = com.stephenseachord.crystalinvasion
+	/System/Library/Frameworks/DeclaredAgeRange.framework/DeclaredAgeRange (compatibility version 1.0.0, current version 1.0.0, weak)
+build/CrystalInvasion.xcarchive/Products/Applications/CrystalInvasion.app/PrivacyInfo.xcprivacy
+build/CrystalInvasion.xcarchive/Products/Applications/CrystalInvasion.app/Frameworks/GoogleMobileAds.framework/PrivacyInfo.xcprivacy
+build/CrystalInvasion.xcarchive/Products/Applications/CrystalInvasion.app/Frameworks/UserMessagingPlatform.framework/PrivacyInfo.xcprivacy
+ 17M	build/CrystalInvasion.xcarchive/Products/Applications/CrystalInvasion.app
