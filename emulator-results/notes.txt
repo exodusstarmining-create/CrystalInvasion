@@ -1,0 +1,21 @@
+install: Performing Streamed Install Success 
+start: LaunchState: COLD TotalTime: 5093  screen 1080x2400
+menu: {"state":"title","on":"ovMenu","level":1,"score":0,"H":810,"W":412,"music":true,"sound":"running","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+banner: store age range: unknown (-6: Age Signals Error: -6)|banner showing (Google's test ad), personalized: true|
+playing: {"state":"play","level":1,"score":5684000,"lives":2,"shots":24,"fps":14}
+Back in a game: {"state":"paused","on":"ovPause","level":1,"score":5684000,"H":810,"W":412,"music":true,"sound":"running","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+Back again: {"state":"play","on":"","level":1,"score":5684000,"H":810,"W":412,"music":true,"sound":"running","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+home: page: {"state":"paused","on":"ovPause","level":1,"score":5684000,"H":810,"W":412,"music":true,"sound":"suspended","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+returned: {"state":"paused","on":"ovPause","level":1,"score":5684000,"H":810,"W":412,"music":true,"sound":"running","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+bottom-edge touches: stayed in the game 6 of 6; {"state":"play","on":"","level":1,"score":5904000,"H":810,"W
+privacy: {"personal":true,"locked":false,"consent":true}
+ads off: {"personal":false,"locked":false,"consent":true}
+world scores opened: topResumedActivity=ActivityRecord{3fdc31f u0 com.stephenseachord.crystalinvasion/.MainActivity t8}
+policy link: topResumedActivity=ActivityRecord{e70b51 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t9}
+Back on the menu: topResumedActivity=ActivityRecord{e70b51 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t9} | still ready: process 3499
+after the page stopped: {"state":"title","on":"ovMenu","level":1,"score":0,"H":810,"W":412,"music":true,"sound":"running","art":true,"app":true,"adSpace":false,"ver":"Version 1.0"}
+closed and opened: choices kept: [{"personal":false,"locked":false,"consent":true},2,true]
+offline: {"state":"play","level":1,"score":1942000,"lives":3,"shots":5,"fps":23}
+game log: bars hidden again after 2|bars hidden again after 1|bars hidden again after 1|bars hidden again after 3|bars hidden again after 4|new best on medium: 5904000|personalized ads: off|banner showing (Google's test ad), personalized: false|page process gone, crashed=true|store age range: unknown (-6: Age Signals Error: -6)|banner showing (Google's test ad), personalized: false|store age range: unknown (-6: Age Signals Error: -6)|consent check: Error making request.|no banner now (Exception in CronetUrlRequest: net::ERR_INTERNET_DISCONNECTED, ErrorCode=2, InternalErrorCode=-106, Retryable=false), trying again in 30 s|
+app deaths: 12-27 19:34:00.298   521  2790 E ActivityManager: ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)|12-27 19:35:57.082  1024  1322 D BtGatt.ScanManager: app died, unregister scanner - 2|12-27 19:35:57.085  1024  1322 D BtGatt.ScanManager: app died, unregister scanner - 1|12-27 19:38:03.315   521   593 W ActivityTaskManager: Force removing ActivityRecord{3fdc31f u0 com.stephenseachord.crystalinvasion/.MainActivity t8 f}}: app died, no saved state|12-27 19:38:17.746   521  2064 W ActivityTaskManager: Force removing ActivityRecord{5eb43f9 u0 com.stephenseachord.crystalinvasion/.MainActivity t10 f}}: app died, no saved state|
+memory:  TOTAL PSS: 115217 TOTAL RSS: 253720 TOTAL SWAP PSS: 167

@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.stephenseachord.crystalinvasion/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.stephenseachord.crystalinvasion/.MainActivity
+TotalTime: 5093
+WaitTime: 5118
+Complete
